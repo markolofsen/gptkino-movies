@@ -1,6 +1,6 @@
-# Horrorfilme
+# Horror
 
-[Alle Listen](../../README.md) · [gptkino.com](https://gptkino.com/de/)
+[Inhalt](../README.md) · [gptkino.com](https://gptkino.com/de/)
 
 1. [Sieben](https://gptkino.com/de/watch/srwc2-seven-1995/) (1995) · David Fincher
 2. [Das Schweigen der Lämmer](https://gptkino.com/de/watch/gpsk9-the-silence-of-the-lambs-1991/) (1991) · Jonathan Demme
@@ -52,3 +52,53 @@
 48. [Auslöschung](https://gptkino.com/de/watch/n8b96-annihilation-2018/) (2018) · Alex Garland
 49. [10 Cloverfield Lane](https://gptkino.com/de/watch/sbf3r-10-cloverfield-lane-2016/) (2016) · Dan Trachtenberg
 50. [Super 8](https://gptkino.com/de/watch/nrc9p-super-8-2011/) (2011) · J. J. Abrams
+51. [Der Nebel](https://gptkino.com/de/watch/k7ccp-the-mist-2008/) (2007) · Frank Darabont
+52. [Interview mit einem Vampir](https://gptkino.com/de/watch/dc2px-interview-with-the-vampire-1994/) (1994) · Neil Jordan
+53. [From Dusk Till Dawn](https://gptkino.com/de/watch/wvkw6-from-dusk-till-dawn-1996/) (1996) · Robert Rodriguez
+54. [Insidious](https://gptkino.com/de/watch/ctr9q-insidious-2011/) (2010) · James Wan
+55. [Hellboy](https://gptkino.com/de/watch/3cdqv-hellboy-2004/) (2004) · Guillermo del Toro
+56. [Die Mumie kehrt zurück](https://gptkino.com/de/watch/qx697-the-mummy-returns-2001/) (2001) · Stephen Sommers
+57. [28 Weeks Later](https://gptkino.com/de/watch/qhw6z-28-weeks-later-2007/) (2007) · Juan Carlos Fresnadillo
+58. [Es Kapitel 2](https://gptkino.com/de/watch/cb5vg-it-chapter-two-2019/) (2019) · Andy Muschietti
+59. [The Witch](https://gptkino.com/de/watch/b7gf7-the-witch-2016/) (2015) · Robert Eggers
+60. [Alien 3](https://gptkino.com/de/watch/r7f5t-alien-3-1992/) (1992) · David Fincher
+61. [Conjuring 2](https://gptkino.com/de/watch/x5txc-the-conjuring-2-2016/) (2016) · James Wan
+62. [Frankenstein](https://gptkino.com/de/watch/9twg6-frankenstein-2025/) (2025) · Guillermo del Toro
+63. [Alien: Covenant](https://gptkino.com/de/watch/3qzb2-alien-covenant-2017/) (2017) · Ridley Scott
+64. [Final Destination](https://gptkino.com/de/watch/mg9p8-final-destination-2000/) (2000) · James Wong
+65. [Blade](https://gptkino.com/de/watch/dczk8-blade-1998/) (1998) · Stephen Norrington
+66. [Scary Movie](https://gptkino.com/de/watch/53k6s-scary-movie-2000/) (2000) · Keenen Ivory Wayans
+67. [Death Proof – Todsicher](https://gptkino.com/de/watch/zzgwz-death-proof-2007/) (2007) · Quentin Tarantino
+68. [Don’t Breathe](https://gptkino.com/de/watch/jzhjr-dont-breathe-2016/) (2016) · Fede Álvarez
+69. [Der Schacht](https://gptkino.com/de/watch/z82k5-the-platform-2020/) (2019) · Galder Gaztelu-Urrutia
+70. [A Quiet Place 2](https://gptkino.com/de/watch/j2vb4-a-quiet-place-part-ii-2020/) (2020) · John Krasinski
+71. [New Moon – Biss zur Mittagsstunde](https://gptkino.com/de/watch/5j38d-the-twilight-saga-new-moon-2009/) (2009) · Chris Weitz
+72. [Sinister](https://gptkino.com/de/watch/jkh4d-sinister-2012/) (2012) · Scott Derrickson
+73. [Blair Witch Project](https://gptkino.com/de/watch/bmxv7-the-blair-witch-project-1999/) (1999) · Eduardo Sánchez, Daniel Myrick
+74. [Resident Evil](https://gptkino.com/de/watch/zxhqk-resident-evil-2002/) (2002) · Paul W. S. Anderson
+75. [Train to Busan](https://gptkino.com/de/watch/msbv3-train-to-busan-2018/) (2016) · Yeon Sang-ho
+76. [Zimmer 1408](https://gptkino.com/de/watch/q9jxg-1408-2007/) (2007) · Mikael Håfström
+77. [Hannibal](https://gptkino.com/de/watch/d98pb-hannibal-2001-tt0212985/) (2001) · Ridley Scott
+78. [Roter Drache](https://gptkino.com/de/watch/5jjxj-red-dragon-2002/) (2002) · Brett Ratner
+79. [Coraline](https://gptkino.com/de/watch/4xskr-coraline-2009/) (2009) · Henry Selick
+80. [Der Leuchtturm](https://gptkino.com/de/watch/b7tz6-the-lighthouse-2020/) (2019) · Robert Eggers
+81. [Van Helsing](https://gptkino.com/de/watch/rbmhf-van-helsing-2004/) (2004) · Stephen Sommers
+82. [Glass](https://gptkino.com/de/watch/rx9hn-glass-2019/) (2019) · M. Night Shyamalan
+83. [It Follows](https://gptkino.com/de/watch/dbnhw-it-follows-2015/) (2014) · David Robert Mitchell
+84. [Underworld](https://gptkino.com/de/watch/bhqg5-underworld-2004-tt0320691/) (2003) · Len Wiseman
+85. [The Village – Das Dorf](https://gptkino.com/de/watch/3338b-the-village-2004/) (2004) · M. Night Shyamalan
+86. [Hellboy – Die goldene Armee](https://gptkino.com/de/watch/22jkw-hellboy-ii-the-golden-army-2008/) (2008) · Guillermo del Toro
+87. [Identität](https://gptkino.com/de/watch/fkqxj-identity-2003/) (2003) · James Mangold
+88. [Alien: Romulus](https://gptkino.com/de/watch/5nkht-alien-romulus-2024/) (2024) · Fede Álvarez
+89. [Nightmare – Mörderische Träume](https://gptkino.com/de/watch/55hqp-a-nightmare-on-elm-street-1984/) (1984) · Wes Craven
+90. [Alien – Die Wiedergeburt](https://gptkino.com/de/watch/7fnmg-alien-resurrection-1997/) (1997) · Jean-Pierre Jeunet
+91. [Der Unsichtbare](https://gptkino.com/de/watch/xwwpg-the-invisible-man-2020/) (2020) · Leigh Whannell
+92. [Nosferatu – Der Untote](https://gptkino.com/de/watch/xpkjr-nosferatu-2025/) (2024) · Robert Eggers
+93. [Barbarian](https://gptkino.com/de/watch/gnzpm-barbarian-2022/) (2022) · Zach Cregger
+94. [Orphan – Das Waisenkind](https://gptkino.com/de/watch/f5x6p-orphan-2009/) (2009) · Jaume Collet-Serra
+95. [Life](https://gptkino.com/de/watch/qvhcz-life-2017/) (2017) · Daniel Espinosa
+96. [Das Parfum – Die Geschichte eines Mörders](https://gptkino.com/de/watch/nz9tn-perfume-the-story-of-a-murderer-2006/) (2006) · Tom Tykwer
+97. [Prey](https://gptkino.com/de/watch/v5rvh-prey-2022/) (2022) · Dan Trachtenberg
+98. [The Descent – Abgrund des Grauens](https://gptkino.com/de/watch/t5ngp-the-descent-2006/) (2005) · Neil Marshall
+99. [The Black Phone](https://gptkino.com/de/watch/ttfzj-the-black-phone-2021/) (2021) · Scott Derrickson
+100. [Ghost Rider](https://gptkino.com/de/watch/bjzwv-ghost-rider-2007/) (2007) · Mark Steven Johnson

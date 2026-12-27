@@ -1,0 +1,104 @@
+# Hong Kong SAR China
+
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
+
+1. [The Departed](https://gptkino.com/watch/xwzjr-the-departed-2006/) (2006) · Martin Scorsese
+2. [Blade Runner](https://gptkino.com/watch/wkxb9-blade-runner-1982/) (1982) · Ridley Scott
+3. [Mission: Impossible – Rogue Nation](https://gptkino.com/watch/3bjtg-mission-impossible-rogue-nation-2015/) (2015) · Christopher McQuarrie
+4. [Cloud Atlas](https://gptkino.com/watch/wpjz4-cloud-atlas-2012/) (2012) · Lilly Wachowski, Lana Wachowski
+5. [Crouching Tiger, Hidden Dragon](https://gptkino.com/watch/qfdc9-crouching-tiger-hidden-dragon-2001/) (2000) · Ang Lee
+6. [Ip Man](https://gptkino.com/watch/fzhrj-ip-man-2010/) (2008) · Wilson Yip
+7. [Assassin's Creed](https://gptkino.com/watch/qkmjw-assassins-creed-2016/) (2016) · Justin Kurzel
+8. [In the Mood for Love](https://gptkino.com/watch/2k225-in-the-mood-for-love-2001/) (2000) · Wong Kar-wai
+9. [Kung Fu Hustle](https://gptkino.com/watch/998nr-kung-fu-hustle-2005/) (2004) · Stephen Chow
+10. [The Mitchells vs. The Machines](https://gptkino.com/watch/k6pxq-the-mitchells-vs-the-machines-2021/) (2021) · Jeff Rowe, Mike Rianda
+11. [Infernal Affairs](https://gptkino.com/watch/g2jm9-infernal-affairs-2004/) (2002) · Alan Mak, Andrew Lau
+12. [My Name Is Khan](https://gptkino.com/watch/x5s93-my-name-is-khan-2010/) (2010) · Karan Johar
+13. [House of Flying Daggers](https://gptkino.com/watch/ppk64-house-of-flying-daggers-2005/) (2004) · Zhang Yimou
+14. [Ip Man 2](https://gptkino.com/watch/4bv5q-ip-man-2-2011/) (2010) · Wilson Yip
+15. [Chungking Express](https://gptkino.com/watch/k6d67-chungking-express-1999/) (1994) · Wong Kar-wai
+16. [Shaolin Soccer](https://gptkino.com/watch/5ftgr-shaolin-soccer-2005/) (2001) · Stephen Chow
+17. [Fearless](https://gptkino.com/watch/p9m77-fearless-2006/) (2006) · Ronny Yu
+18. [Ip Man 3](https://gptkino.com/watch/4v9dg-ip-man-3-2017/) (2015) · Wilson Yip
+19. [2046](https://gptkino.com/watch/666h7-2046-2005/) (2004) · Wong Kar-wai
+20. [Fallen Angels](https://gptkino.com/watch/ghsng-fallen-angels-1998/) (1995) · Wong Kar-wai
+21. [Hard Boiled](https://gptkino.com/watch/8pz2z-hard-boiled-1992/) (1992) · John Woo
+22. [My Blueberry Nights](https://gptkino.com/watch/m4vvd-my-blueberry-nights-2008/) (2007) · Wong Kar-wai
+23. [Superman IV: The Quest for Peace](https://gptkino.com/watch/4kjrg-superman-iv-the-quest-for-peace-1987/) (1987) · Sidney J. Furie
+24. [The Killer](https://gptkino.com/watch/mv7tp-the-killer-1997/) (1989) · John Woo
+25. [Drunken Master II](https://gptkino.com/watch/n3wn4-drunken-master-ii-1994/) (1994) · Lau Kar-leung
+26. [Rumble in the Bronx](https://gptkino.com/watch/rvss6-rumble-in-the-bronx-1997/) (1995) · Stanley Tong
+27. [Curse of the Golden Flower](https://gptkino.com/watch/dz865-curse-of-the-golden-flower-2007/) (2006) · Zhang Yimou
+28. [Police Story](https://gptkino.com/watch/bjq2m-police-story-1985/) (1985) · Jackie Chan
+29. [Who Am I?](https://gptkino.com/watch/6p2x8-who-am-i-1998/) (1998) · Benny Chan, Jackie Chan
+30. [Astro Boy](https://gptkino.com/watch/h8wwc-astro-boy-2009/) (2009) · David Bowers
+31. [Ip Man 4: The Finale](https://gptkino.com/watch/7n62f-ip-man-4-the-finale-2020/) (2019) · Wilson Yip
+32. [Happy Together](https://gptkino.com/watch/9qwv7-happy-together-1999/) (1997) · Wong Kar-wai
+33. [The Grandmaster](https://gptkino.com/watch/m852k-the-grandmaster-2014/) (2013) · Wong Kar-wai
+34. [The Legend Is Born – Ip Man](https://gptkino.com/watch/svnfn-the-legend-is-born-ip-man-2010/) (2010) · Herman Yau
+35. [The Furious](https://gptkino.com/watch/cffmv-the-furious-2025/) (2025) · Kenji Tanigaki
+36. [Mr. Nice Guy](https://gptkino.com/watch/shb35-mr-nice-guy-1999/) (1997) · Sammo Hung
+37. [New Police Story](https://gptkino.com/watch/jnbnt-new-police-story-2006/) (2004) · Benny Chan
+38. [The Eye](https://gptkino.com/watch/s9n5v-the-eye-2002/) (2002) · Oxide Pang Chun, Danny Pang Phat
+39. [A Better Tomorrow](https://gptkino.com/watch/f7zdn-a-better-tomorrow-1996/) (1986) · John Woo
+40. [Days of Being Wild](https://gptkino.com/watch/pznm3-days-of-being-wild-2008/) (1990) · Wong Kar-wai
+41. [Terminal](https://gptkino.com/watch/km5g3-terminal-2018/) (2018) · Vaughn Stein
+42. [Supercop](https://gptkino.com/watch/5t6z5-supercop-1993/) (1992) · Stanley Tong
+43. [Fist of Legend](https://gptkino.com/watch/22rxp-fist-of-legend-1994/) (1994) · Gordon Chan
+44. [CZ12](https://gptkino.com/watch/sd8xt-cz12-2012/) (2012) · Jackie Chan
+45. [Police Story 2](https://gptkino.com/watch/fssbv-police-story-2-1988/) (1988) · Jackie Chan
+46. [Armour of God II: Operation Condor](https://gptkino.com/watch/w27tc-armour-of-god-ii-operation-condor-1991/) (1991) · Jackie Chan
+47. [Armour of God](https://gptkino.com/watch/7cbqn-armour-of-god-1988/) (1986) · Eric Tsang, Jackie Chan
+48. [First Strike](https://gptkino.com/watch/5wcrf-first-strike-1998/) (1996) · Stanley Tong
+49. [To Live](https://gptkino.com/watch/ggg8d-to-live-1994/) (1994) · Zhang Yimou
+50. [Three... Extremes](https://gptkino.com/watch/5mstd-three-extremes-2004/) (2004) · Fruit Chan, Takashi Miike
+51. [Once Upon a Time in China](https://gptkino.com/watch/kzd5s-once-upon-a-time-in-china-1991/) (1991) · Tsui Hark
+52. [Infernal Affairs II](https://gptkino.com/watch/3gmh6-infernal-affairs-ii-2003/) (2003) · Alan Mak, Andrew Lau
+53. [Project A](https://gptkino.com/watch/zddzg-project-a-1985/) (1983) · Sammo Hung, Jackie Chan
+54. [Shaolin](https://gptkino.com/watch/s6n47-shaolin-2011/) (2011) · Benny Chan
+55. [CJ7](https://gptkino.com/watch/6m7g9-cj7-2008/) (2008) · Stephen Chow
+56. [The Assassin](https://gptkino.com/watch/fmxkj-the-assassin-2016/) (2015) · Hou Hsiao-Hsien
+57. [Ashes of Time](https://gptkino.com/watch/dw5c5-ashes-of-time-1994/) (1994) · Wong Kar-wai
+58. [Iron Monkey](https://gptkino.com/watch/v5pm2-iron-monkey-1993/) (1993) · Yuen Woo-ping
+59. [Wheels on Meals](https://gptkino.com/watch/2k7v2-wheels-on-meals-1985/) (1984) · Sammo Hung
+60. [The Myth](https://gptkino.com/watch/c4j4t-the-myth-2005/) (2005) · Stanley Tong
+61. [Rob-B-Hood](https://gptkino.com/watch/244z8-rob-b-hood-2006/) (2006) · Benny Chan
+62. [Riki-oh: The Story of Ricky](https://gptkino.com/watch/99jm7-riki-oh-the-story-of-ricky-1992/) (1991) · Lam Nai-Choi
+63. [Little Big Soldier](https://gptkino.com/watch/7ckj2-little-big-soldier-2011/) (2011) · Ding Sheng
+64. [The Shadow's Edge](https://gptkino.com/watch/vgmx3-the-shadows-edge-2026/) (2025) · Larry Yang
+65. [Infernal Affairs III](https://gptkino.com/watch/6w57h-infernal-affairs-iii-2022/) (2003) · Alan Mak, Andrew Lau
+66. [Flash Point](https://gptkino.com/watch/z8k8t-flash-point-2007/) (2007) · Wilson Yip
+67. [Shinjuku Incident](https://gptkino.com/watch/9k9gf-shinjuku-incident-2009/) (2009) · Derek Yee
+68. [As Tears Go By](https://gptkino.com/watch/xdrcd-as-tears-go-by-1988/) (1988) · Wong Kar-wai
+69. [Twin Dragons](https://gptkino.com/watch/vd2d5-twin-dragons-1992/) (1992) · Tsui Hark, Ringo Lam
+70. [A Touch of Sin](https://gptkino.com/watch/9nv2s-a-touch-of-sin-2014/) (2013) · Jia Zhangke
+71. [SPL: Sha Po Lang](https://gptkino.com/watch/x5452-spl-sha-po-lang-2005/) (2005) · Wilson Yip
+72. [City Hunter](https://gptkino.com/watch/3z9d9-city-hunter-1993/) (1993) · Wong Jing
+73. [Bullet in the Head](https://gptkino.com/watch/7v6nr-bullet-in-the-head-1991/) (1990) · John Woo
+74. [Gorgeous](https://gptkino.com/watch/9hhdc-gorgeous-2001/) (1999) · Vincent Kok
+75. [A Better Tomorrow 2](https://gptkino.com/watch/ckczx-a-better-tomorrow-2-1987/) (1987) · John Woo
+76. [A Chinese Ghost Story](https://gptkino.com/watch/5jkbx-a-chinese-ghost-story-1992/) (1987) · Ching Siu-tung
+77. [Twilight of the Warriors: Walled In](https://gptkino.com/watch/kt3jz-twilight-of-the-warriors-walled-in-2025/) (2024) · Soi Cheang
+78. [Black Mask](https://gptkino.com/watch/kkbwh-black-mask-1998/) (1996) · Daniel Lee
+79. [Kung Fu Jungle](https://gptkino.com/watch/jcggv-kung-fu-jungle-2014/) (2014) · Teddy Chan
+80. [Project A Part II](https://gptkino.com/watch/6bc24-project-a-part-ii-1991/) (1987) · Jackie Chan
+81. [Election](https://gptkino.com/watch/zpdvt-election-2011/) (2005) · Johnnie To
+82. [Detective Dee and the Mystery of the Phantom Flame](https://gptkino.com/watch/zdm2r-detective-dee-and-the-mystery-of-the-phantom-flame-2010/) (2010) · Tsui Hark
+83. [Hacker](https://gptkino.com/watch/c6qrz-hacker-2016/) (2016) · Akan Satajew
+84. [Ip Man: The Final Fight](https://gptkino.com/watch/kkv49-ip-man-the-final-fight-2013/) (2013) · Herman Yau
+85. [Tai Chi Master](https://gptkino.com/watch/xnst4-tai-chi-master-1996/) (1993) · Yuen Woo-ping
+86. [Drug War](https://gptkino.com/watch/s7n4m-drug-war-2012/) (2012) · Johnnie To
+87. [Once Upon a Time in China II](https://gptkino.com/watch/t7d2c-once-upon-a-time-in-china-ii-1992/) (1992) · Tsui Hark
+88. [Legend of the Fist: The Return of Chen Zhen](https://gptkino.com/watch/tkwks-legend-of-the-fist-the-return-of-chen-zhen-2010/) (2010) · Andrew Lau
+89. [Dumplings](https://gptkino.com/watch/jd4st-dumplings-2006/) (2004) · Fruit Chan
+90. [The Mermaid](https://gptkino.com/watch/d3xjw-the-mermaid-2016/) (2016) · Stephen Chow
+91. [Thunderbolt](https://gptkino.com/watch/b2gpt-thunderbolt-1995/) (1995) · Dante Lam, Frankie Chan
+92. [Master Z: The Ip Man Legacy](https://gptkino.com/watch/mmrqf-master-z-the-ip-man-legacy-2019/) (2018) · Yuen Woo-ping
+93. [The God of Cookery](https://gptkino.com/watch/v3nnc-the-god-of-cookery-1996/) (1996) · Lee Lik-chee, Stephen Chow
+94. [Dragons Forever](https://gptkino.com/watch/2t3j4-dragons-forever-1988/) (1988) · Sammo Hung
+95. [Initial D](https://gptkino.com/watch/bgjkt-initial-d-2006/) (2005) · Andrew Lau, Alan Mak
+96. [Exiled](https://gptkino.com/watch/g24jt-exiled-2007/) (2006) · Johnnie To
+97. [Black Coal, Thin Ice](https://gptkino.com/watch/8r9z8-black-coal-thin-ice-2014/) (2014) · Diao Yinan
+98. [Seven Swords](https://gptkino.com/watch/tg73k-seven-swords-2005/) (2005) · Tsui Hark
+99. [A Chinese Odyssey Part Two: Cinderella](https://gptkino.com/watch/pkgfz-a-chinese-odyssey-part-two-cinderella-1995/) (1995) · Jeffrey Lau
+100. [A Chinese Odyssey](https://gptkino.com/watch/jvvw7-a-chinese-odyssey-1995/) (1995) · Jeffrey Lau

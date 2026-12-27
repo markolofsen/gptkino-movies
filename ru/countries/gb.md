@@ -1,6 +1,6 @@
-# Британские фильмы
+# Великобритания
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Тёмный рыцарь](https://gptkino.com/ru/watch/ktb9k-the-dark-knight-2022/) (2008) · Christopher Nolan
 2. [Начало](https://gptkino.com/ru/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
@@ -52,3 +52,53 @@
 48. [Богемская рапсодия](https://gptkino.com/ru/watch/hcmjm-bohemian-rhapsody-2018/) (2018) · Bryan Singer
 49. [Карты, деньги, два ствола](https://gptkino.com/ru/watch/3qkxr-lock-stock-and-two-smoking-barrels-1999/) (1998) · Guy Ritchie
 50. [Троя](https://gptkino.com/ru/watch/6tx2d-troy-2004/) (2004) · Wolfgang Petersen
+51. [Из машины](https://gptkino.com/ru/watch/rd3kr-ex-machina-2015/) (2014) · Alex Garland
+52. [Зомби по имени Шон](https://gptkino.com/ru/watch/cd2sn-shaun-of-the-dead-2004/) (2004) · Edgar Wright
+53. [Одиссея](https://gptkino.com/ru/watch/fvmg2-the-odyssey-2026/) (2026) · Christopher Nolan
+54. [Пипец](https://gptkino.com/ru/watch/q2tvm-kick-ass-2010/) (2010) · Matthew Vaughn
+55. [Ярость](https://gptkino.com/ru/watch/vcdtc-fury-2015/) (2014) · David Ayer
+56. [Три билборда на границе Эббинга, Миссури](https://gptkino.com/ru/watch/5zg7d-three-billboards-outside-ebbing-missouri-2017/) (2017) · Martin McDonagh
+57. [Реальная любовь](https://gptkino.com/ru/watch/zjcfb-love-actually-2003/) (2003) · Richard Curtis
+58. [Люси](https://gptkino.com/ru/watch/q9pbf-lucy-2014/) (2014) · Luc Besson
+59. [Люди Икс: Последняя битва](https://gptkino.com/ru/watch/gv87j-x-men-the-last-stand-2009/) (2006) · Brett Ratner
+60. [Чарли и шоколадная фабрика](https://gptkino.com/ru/watch/jxjx3-charlie-and-the-chocolate-factory-2005/) (2005) · Tim Burton
+61. [Люди Икс: Начало. Росомаха](https://gptkino.com/ru/watch/b2h5z-x-men-origins-wolverine-2009/) (2009) · Gavin Hood
+62. [Дитя человеческое](https://gptkino.com/ru/watch/hknm3-children-of-men-2007/) (2006) · Alfonso Cuarón
+63. [Типа крутые легавые](https://gptkino.com/ru/watch/nq45x-hot-fuzz-2007/) (2007) · Edgar Wright
+64. [Гонка](https://gptkino.com/ru/watch/rgkj7-rush-2013/) (2013) · Ron Howard
+65. [28 дней спустя](https://gptkino.com/ru/watch/wncjx-28-days-later-2003/) (2002) · Danny Boyle
+66. [Фантастические твари и где они обитают](https://gptkino.com/ru/watch/c7j9s-fantastic-beasts-and-where-to-find-them-2016/) (2016) · David Yates
+67. [Росомаха: Бессмертный](https://gptkino.com/ru/watch/svbgd-the-wolverine-2013/) (2013) · James Mangold
+68. [Мы — Миллеры](https://gptkino.com/ru/watch/xtqgn-were-the-millers-2013/) (2013) · Rawson Marshall Thurber
+69. [Миссия невыполнима](https://gptkino.com/ru/watch/92b3w-mission-impossible-1996/) (1996) · Brian De Palma
+70. [Банды Нью-Йорка](https://gptkino.com/ru/watch/twqx3-gangs-of-new-york-2003/) (2002) · Martin Scorsese
+71. [Теория всего](https://gptkino.com/ru/watch/k3njg-the-theory-of-everything-2015/) (2014) · James Marsh
+72. [Квант милосердия](https://gptkino.com/ru/watch/hsf6r-quantum-of-solace-2008/) (2008) · Marc Forster
+73. [Шерлок Холмс: Игра теней](https://gptkino.com/ru/watch/tc9b5-sherlock-holmes-a-game-of-shadows-2011/) (2011) · Guy Ritchie
+74. [007: Спектр](https://gptkino.com/ru/watch/b22zz-spectre-2015/) (2015) · Sam Mendes
+75. [Скотт Пилигрим против всех](https://gptkino.com/ru/watch/wp583-scott-pilgrim-vs-the-world-2010/) (2010) · Edgar Wright
+76. [Залечь на дно в Брюгге](https://gptkino.com/ru/watch/3cspr-in-bruges-2008/) (2008) · Martin McDonagh
+77. [Солдаты неудачи](https://gptkino.com/ru/watch/k48gc-tropic-thunder-2008/) (2008) · Ben Stiller
+78. [Не время умирать](https://gptkino.com/ru/watch/f9rcx-no-time-to-die-2021/) (2021) · Cary Joji Fukunaga
+79. [Комната](https://gptkino.com/ru/watch/3phn2-room-2015/) (2015) · Lenny Abrahamson
+80. [Борат](https://gptkino.com/ru/watch/5j5zn-borat-2006/) (2006) · Larry Charles
+81. [Субстанция](https://gptkino.com/ru/watch/jh2gn-the-substance-2024/) (2024) · Coralie Fargeat
+82. [Алиса в Стране чудес](https://gptkino.com/ru/watch/n8tmk-alice-in-wonderland-2010/) (2010) · Tim Burton
+83. [Джентльмены](https://gptkino.com/ru/watch/pc6nn-the-gentlemen-2019/) (2019) · Guy Ritchie
+84. [Хроники Нарнии: Лев, колдунья и волшебный шкаф](https://gptkino.com/ru/watch/7fc8r-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005/) (2005) · Andrew Adamson
+85. [Миссия невыполнима: Племя изгоев](https://gptkino.com/ru/watch/3bjtg-mission-impossible-rogue-nation-2015/) (2015) · Christopher McQuarrie
+86. [Машинист](https://gptkino.com/ru/watch/9t4tg-the-machinist-2005/) (2004) · Brad Anderson
+87. [С широко закрытыми глазами](https://gptkino.com/ru/watch/65wk8-eyes-wide-shut-1999/) (1999) · Stanley Kubrick
+88. [Бойфренд из будущего](https://gptkino.com/ru/watch/mx56x-about-time-2013/) (2013) · Richard Curtis
+89. [Вечные](https://gptkino.com/ru/watch/75qf3-eternals-2021/) (2021) · Chloé Zhao
+90. [Человек-паук: Новый день](https://gptkino.com/ru/watch/wj2n7-spider-man-brand-new-day-2026/) (2026) · Destin Daniel Cretton
+91. [Бэтмен](https://gptkino.com/ru/watch/8mc3t-batman-1989/) (1989) · Tim Burton
+92. [Житие Брайана по Монти Пайтону](https://gptkino.com/ru/watch/kkm42-monty-pythons-life-of-brian-1980/) (1980) · Terry Jones
+93. [Особо опасен](https://gptkino.com/ru/watch/992bs-wanted-2008/) (2008) · Timur Bekmambetov
+94. [Бедные-несчастные](https://gptkino.com/ru/watch/mv99n-poor-things-2024/) (2023) · Yorgos Lanthimos
+95. [Ночь в музее](https://gptkino.com/ru/watch/f5c46-night-at-the-museum-2007/) (2006) · Shawn Levy
+96. [Ограбление по-итальянски](https://gptkino.com/ru/watch/w2rc6-the-italian-job-2003/) (2003) · F. Gary Gray
+97. [Суини Тодд, демон-парикмахер с Флит-стрит](https://gptkino.com/ru/watch/skjxw-sweeney-todd-the-demon-barber-of-fleet-street-2008/) (2007) · Tim Burton
+98. [Kingsman: Золотое кольцо](https://gptkino.com/ru/watch/sth38-kingsman-the-golden-circle-2017/) (2017) · Matthew Vaughn
+99. [Аннигиляция](https://gptkino.com/ru/watch/n8b96-annihilation-2018/) (2018) · Alex Garland
+100. [Луна 2112](https://gptkino.com/ru/watch/zj3md-moon-2010/) (2009) · Duncan Jones

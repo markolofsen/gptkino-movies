@@ -1,6 +1,6 @@
 # Action
 
-[All lists](../../README.md) · [gptkino.com](https://gptkino.com/)
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
 
 1. [The Dark Knight](https://gptkino.com/watch/ktb9k-the-dark-knight-2022/) (2008) · Christopher Nolan
 2. [Inception](https://gptkino.com/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
@@ -52,3 +52,53 @@
 48. [The Batman](https://gptkino.com/watch/n5k8k-the-batman-2022/) (2022) · Matt Reeves
 49. [Logan](https://gptkino.com/watch/td73s-logan-2017/) (2017) · James Mangold
 50. [Star Wars: Episode I – The Phantom Menace](https://gptkino.com/watch/qvfzh-star-wars-episode-i-the-phantom-menace-2001/) (1999) · George Lucas
+51. [The Hobbit: An Unexpected Journey](https://gptkino.com/watch/kd6xb-the-hobbit-an-unexpected-journey-2012/) (2012) · Peter Jackson
+52. [Star Wars: Episode III – Revenge of the Sith](https://gptkino.com/watch/87bsm-star-wars-episode-iii-revenge-of-the-sith-2025/) (2005) · George Lucas
+53. [Black Panther](https://gptkino.com/watch/cgzjv-black-panther-2018/) (2018) · Ryan Coogler
+54. [Thor: Ragnarok](https://gptkino.com/watch/v5q3h-thor-ragnarok-2017/) (2017) · Taika Waititi
+55. [The Incredibles](https://gptkino.com/watch/rk246-the-incredibles-2004/) (2004) · Brad Bird
+56. [300](https://gptkino.com/watch/36rvw-300-2006/) (2006) · Zack Snyder
+57. [Top Gun: Maverick](https://gptkino.com/watch/xr2rk-top-gun-maverick-2022/) (2022) · Joseph Kosinski
+58. [How to Train Your Dragon](https://gptkino.com/watch/wk7zq-how-to-train-your-dragon-2010/) (2010) · Dean DeBlois, Chris Sanders
+59. [Doctor Strange](https://gptkino.com/watch/zvd94-doctor-strange-2016/) (2016) · Scott Derrickson
+60. [Blade Runner](https://gptkino.com/watch/wkxb9-blade-runner-1982/) (1982) · Ridley Scott
+61. [I Am Legend](https://gptkino.com/watch/s2ztc-i-am-legend-2008/) (2007) · Francis Lawrence
+62. [Kill Bill: Volume 2](https://gptkino.com/watch/t984c-kill-bill-volume-2-2004/) (2004) · Quentin Tarantino
+63. [Man of Steel](https://gptkino.com/watch/wndjr-man-of-steel-2013/) (2013) · Zack Snyder
+64. [Aliens](https://gptkino.com/watch/8d5k8-aliens-1986/) (1986) · James Cameron
+65. [Spider-Man: Homecoming](https://gptkino.com/watch/h48tz-spider-man-homecoming-2017/) (2017) · Jon Watts
+66. [John Wick](https://gptkino.com/watch/2znkv-john-wick-2015/) (2014) · Chad Stahelski, David Leitch
+67. [Pirates of the Caribbean: Dead Man's Chest](https://gptkino.com/watch/m9z8v-pirates-of-the-caribbean-dead-mans-chest-2006/) (2006) · Gore Verbinski
+68. [Star Wars: Episode II – Attack of the Clones](https://gptkino.com/watch/fpftg-star-wars-episode-ii-attack-of-the-clones-2002/) (2002) · George Lucas
+69. [Dune: Part Two](https://gptkino.com/watch/bwnj8-dune-part-two-2024/) (2024) · Denis Villeneuve
+70. [Spider-Man: Into the Spider-Verse](https://gptkino.com/watch/fd4r6-spider-man-into-the-spider-verse-2019/) (2018) · Bob Persichetti, Rodney Rothman
+71. [Heat](https://gptkino.com/watch/ktnn9-heat-1996/) (1995) · Michael Mann
+72. [Sin City](https://gptkino.com/watch/bthmg-sin-city-2005/) (2005) · Frank Miller, Robert Rodriguez
+73. [Spider-Man 2](https://gptkino.com/watch/3pkbb-spider-man-2-2004/) (2004) · Sam Raimi
+74. [X-Men: Days of Future Past](https://gptkino.com/watch/z26ts-x-men-days-of-future-past-2014/) (2014) · Bryan Singer
+75. [Fargo](https://gptkino.com/watch/4wdjq-fargo-1996/) (1996) · Ethan Coen, Joel Coen
+76. [Ant-Man](https://gptkino.com/watch/5dhp2-ant-man-2015/) (2015) · Peyton Reed
+77. [Thor: The Dark World](https://gptkino.com/watch/fs555-thor-the-dark-world-2013/) (2013) · Alan Taylor
+78. [The Hunger Games: Catching Fire](https://gptkino.com/watch/ptfcw-the-hunger-games-catching-fire-2013/) (2013) · Francis Lawrence
+79. [World War Z](https://gptkino.com/watch/rgpq8-world-war-z-2013/) (2013) · Marc Forster
+80. [The Amazing Spider-Man](https://gptkino.com/watch/kzk82-the-amazing-spider-man-2012/) (2012) · Marc Webb
+81. [Kingsman: The Secret Service](https://gptkino.com/watch/7ff2g-kingsman-the-secret-service-2015/) (2014) · Matthew Vaughn
+82. [Skyfall](https://gptkino.com/watch/rf5kp-skyfall-2012/) (2012) · Sam Mendes
+83. [Blade Runner 2049](https://gptkino.com/watch/962fb-blade-runner-2049-2017/) (2017) · Denis Villeneuve
+84. [X-Men: First Class](https://gptkino.com/watch/xjr8j-x-men-first-class-2011/) (2011) · Matthew Vaughn
+85. [Rogue One: A Star Wars Story](https://gptkino.com/watch/77sjz-rogue-one-a-star-wars-story-2016/) (2016) · Gareth Edwards
+86. [Suicide Squad](https://gptkino.com/watch/6s3np-suicide-squad-2016/) (2016) · David Ayer
+87. [The Hobbit: The Desolation of Smaug](https://gptkino.com/watch/zcwqv-the-hobbit-the-desolation-of-smaug-2013/) (2013) · Peter Jackson
+88. [Casino Royale](https://gptkino.com/watch/sgkxt-casino-royale-2006/) (2006) · Martin Campbell
+89. [District 9](https://gptkino.com/watch/wtjkh-district-9-2009/) (2009) · Neill Blomkamp
+90. [Pirates of the Caribbean: At World's End](https://gptkino.com/watch/sj753-pirates-of-the-caribbean-at-worlds-end-2007/) (2007) · Gore Verbinski
+91. [Wonder Woman](https://gptkino.com/watch/fgdwp-wonder-woman-2017/) (2017) · Patty Jenkins
+92. [Jurassic World](https://gptkino.com/watch/h3w79-jurassic-world-2015/) (2015) · Colin Trevorrow
+93. [Oldboy](https://gptkino.com/watch/9w9jr-oldboy-2005/) (2003) · Park Chan-wook
+94. [The Hateful Eight](https://gptkino.com/watch/rx5c6-the-hateful-eight-2016/) (2015) · Quentin Tarantino
+95. [Star Wars: Episode VIII – The Last Jedi](https://gptkino.com/watch/2bvsh-star-wars-episode-viii-the-last-jedi-2018/) (2017) · Rian Johnson
+96. [Transformers](https://gptkino.com/watch/ndck2-transformers-2007/) (2007) · Michael Bay
+97. [Spider-Man 3](https://gptkino.com/watch/7rd6w-spider-man-3-2007/) (2007) · Sam Raimi
+98. [Tenet](https://gptkino.com/watch/27dwm-tenet-2020/) (2020) · Christopher Nolan
+99. [X-Men](https://gptkino.com/watch/k6zcw-x-men-2009/) (2000) · Bryan Singer
+100. [Sherlock Holmes](https://gptkino.com/watch/nhc8w-sherlock-holmes-2009/) (2009) · Guy Ritchie

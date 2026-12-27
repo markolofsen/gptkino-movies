@@ -1,51 +1,27 @@
-# gptkino movie lists
+# gptkino movie catalog
 
-[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md)
+[English](en/README.md) · [Русский](ru/README.md) · [Deutsch](de/README.md) · [Español](es/README.md)
 
-Film lists from [gptkino.com](https://gptkino.com/): every title links to its page with cast, plot and similar films. Best known first.
+A catalog of 35778 films and 1628 series. Every title links to its page on [gptkino.com](https://gptkino.com/).
 
-- [The 250 best known films](en/top-250.md)
+**[The 250 best known films](en/top-250.md)** · **[All series](en/series.md)**
 
-## By genre
+## All films by year
 
-- [Drama](en/genres/drama.md)
-- [Comedy](en/genres/comedy.md)
-- [Thriller](en/genres/thriller.md)
-- [Action](en/genres/action.md)
-- [Adventure](en/genres/adventure.md)
-- [Science fiction](en/genres/science-fiction.md)
-- [Crime](en/genres/crime.md)
-- [Horror](en/genres/horror.md)
-- [Romance](en/genres/romance.md)
-- [Fantasy](en/genres/fantasy.md)
-- [Mystery](en/genres/mystery.md)
-- [War](en/genres/war.md)
-- [Animation](en/genres/animation.md)
-- [Biography](en/genres/biography.md)
-- [Western](en/genres/western.md)
-- [Documentary](en/genres/documentary.md)
+[Films of 2026 (343)](en/years/2026.md) · [Films of 2025 (712)](en/years/2025.md) · [Films of 2024 (917)](en/years/2024.md) · [Films of 2023 (1006)](en/years/2023.md) · [Films of 2022 (332)](en/years/2022.md) · [Films of 2021 (962)](en/years/2021.md) · [Films of 2020 (908)](en/years/2020.md) · [Films of 2019 (1300)](en/years/2019.md) · [Films of 2018 (1410)](en/years/2018.md) · [Films of 2017 (1387)](en/years/2017.md) · [Films of 2016 (1359)](en/years/2016.md) · [Films of 2015 (1242)](en/years/2015.md) · [Films of 2014 (1294)](en/years/2014.md) · [Films of 2013 (1198)](en/years/2013.md) · [Films of 2012 (1118)](en/years/2012.md) · [Films of 2011 (1072)](en/years/2011.md) · [Films of 2010 (1039)](en/years/2010.md) · [Films of 2009 (991)](en/years/2009.md) · [Films of 2008 (977)](en/years/2008.md) · [Films of 2007 (935)](en/years/2007.md) · [Films of 2006 (915)](en/years/2006.md) · [Films of 2005 (845)](en/years/2005.md) · [Films of 2004 (813)](en/years/2004.md) · [Films of 2003 (732)](en/years/2003.md) · [Films of 2002 (714)](en/years/2002.md) · [Films of 2001 (686)](en/years/2001.md) · [Films of 2000 (656)](en/years/2000.md) · [Films of 1999 (667)](en/years/1999.md) · [Films of 1998 (610)](en/years/1998.md) · [Films of 1997 (589)](en/years/1997.md) · [Films of 1996 (539)](en/years/1996.md) · [Films of 1995 (530)](en/years/1995.md) · [Films of 1994 (493)](en/years/1994.md) · [Films of 1993 (526)](en/years/1993.md) · [Films of 1992 (509)](en/years/1992.md) · [Films of 1991 (527)](en/years/1991.md) · [Films of 1990 (505)](en/years/1990.md) · [Films of 1989 (510)](en/years/1989.md) · [Films of 1988 (471)](en/years/1988.md) · [Films of 1987 (462)](en/years/1987.md) · [Films of 1986 (417)](en/years/1986.md) · [Films of 1985 (453)](en/years/1985.md) · [Films of 1984 (431)](en/years/1984.md) · [Films of 1983 (405)](en/years/1983.md) · [Films of 1982 (425)](en/years/1982.md) · [Films of 1981 (415)](en/years/1981.md) · [Films of 1980 (431)](en/years/1980.md)
 
-## By decade
+## Best known by genre
 
-- [Films of the 1980s](en/decades/1980s.md)
-- [Films of the 1990s](en/decades/1990s.md)
-- [Films of the 2000s](en/decades/2000s.md)
-- [Films of the 2010s](en/decades/2010s.md)
-- [Films of the 2020s](en/decades/2020s.md)
+[Drama](en/genres/drama.md) · [Comedy](en/genres/comedy.md) · [Comedy drama](en/genres/comedy-drama.md) · [Action](en/genres/action.md) · [Thriller](en/genres/thriller.md) · [Crime](en/genres/crime.md) · [Romance](en/genres/romance.md) · [Romantic comedy](en/genres/romantic-comedy.md) · [Documentary](en/genres/documentary.md) · [Horror](en/genres/horror.md) · [Comedy horror](en/genres/comedy-horror.md) · [Fantasy](en/genres/fantasy.md) · [Adventure](en/genres/adventure.md) · [Science fiction](en/genres/science-fiction.md) · [Biography](en/genres/biography.md) · [Mystery](en/genres/mystery.md) · [Musical](en/genres/musical.md) · [War](en/genres/war.md) · [Teen](en/genres/teen.md) · [Historical](en/genres/historical.md) · [Coming of age](en/genres/coming-of-age.md) · [Family](en/genres/family.md) · [Animation](en/genres/animation.md) · [Christmas](en/genres/christmas.md) · [Martial arts](en/genres/martial-arts.md) · [Western](en/genres/western.md)
 
-## By country
+## Best known by country
 
-- [French films](en/countries/fr.md)
-- [Italian films](en/countries/it.md)
-- [German films](en/countries/de.md)
-- [British films](en/countries/gb.md)
-- [Japanese films](en/countries/jp.md)
-- [Korean films](en/countries/kr.md)
-- [Indian films](en/countries/in.md)
-- [Spanish films](en/countries/es.md)
-- [Russian films](en/countries/ru.md)
-- [Soviet films](en/countries/su.md)
+[United Arab Emirates](en/countries/ae.md) · [Argentina](en/countries/ar.md) · [Austria](en/countries/at.md) · [Australia](en/countries/au.md) · [Bosnia & Herzegovina](en/countries/ba.md) · [Bangladesh](en/countries/bd.md) · [Belgium](en/countries/be.md) · [Bulgaria](en/countries/bg.md) · [Brazil](en/countries/br.md) · [Canada](en/countries/ca.md) · [Switzerland](en/countries/ch.md) · [Chile](en/countries/cl.md) · [China](en/countries/cn.md) · [Colombia](en/countries/co.md) · [Czechia](en/countries/cz.md) · [Germany](en/countries/de.md) · [Denmark](en/countries/dk.md) · [Algeria](en/countries/dz.md) · [Estonia](en/countries/ee.md) · [Egypt](en/countries/eg.md) · [Spain](en/countries/es.md) · [Finland](en/countries/fi.md) · [France](en/countries/fr.md) · [United Kingdom](en/countries/gb.md) · [Georgia](en/countries/ge.md) · [Greece](en/countries/gr.md) · [Hong Kong SAR China](en/countries/hk.md) · [Croatia](en/countries/hr.md) · [Hungary](en/countries/hu.md) · [Indonesia](en/countries/id.md) · [Ireland](en/countries/ie.md) · [Israel](en/countries/il.md) · [India](en/countries/in.md) · [Iran](en/countries/ir.md) · [Iceland](en/countries/is.md) · [Italy](en/countries/it.md) · [Japan](en/countries/jp.md) · [South Korea](en/countries/kr.md) · [Kazakhstan](en/countries/kz.md) · [Lebanon](en/countries/lb.md) · [Lithuania](en/countries/lt.md) · [Luxembourg](en/countries/lu.md) · [Latvia](en/countries/lv.md) · [Morocco](en/countries/ma.md) · [North Macedonia](en/countries/mk.md) · [Mexico](en/countries/mx.md) · [Malaysia](en/countries/my.md) · [Nigeria](en/countries/ng.md) · [Netherlands](en/countries/nl.md) · [Norway](en/countries/no.md) · [Nepal](en/countries/np.md) · [New Zealand](en/countries/nz.md) · [Philippines](en/countries/ph.md) · [Pakistan](en/countries/pk.md) · [Poland](en/countries/pl.md) · [Portugal](en/countries/pt.md) · [Qatar](en/countries/qa.md) · [Romania](en/countries/ro.md) · [Serbia](en/countries/rs.md) · [Russia](en/countries/ru.md) · [Sweden](en/countries/se.md) · [Singapore](en/countries/sg.md) · [Slovenia](en/countries/si.md) · [Slovakia](en/countries/sk.md) · [Soviet Union](en/countries/su.md) · [Thailand](en/countries/th.md) · [Tunisia](en/countries/tn.md) · [Türkiye](en/countries/tr.md) · [Taiwan](en/countries/tw.md) · [Ukraine](en/countries/ua.md) · [United States](en/countries/us.md) · [Uruguay](en/countries/uy.md) · [Vietnam](en/countries/vn.md) · [South Africa](en/countries/za.md)
+
+## Best known by decade
+
+[Films of the 2020s](en/decades/2020s.md) · [Films of the 2010s](en/decades/2010s.md) · [Films of the 2000s](en/decades/2000s.md) · [Films of the 1990s](en/decades/1990s.md) · [Films of the 1980s](en/decades/1980s.md)
 
 ---
 
-Generated from the gptkino catalog; edits by hand are overwritten.
+Updated: 2026-12-27. Found a mistake? [Tell us](https://github.com/markolofsen/gptkino-movies/issues).

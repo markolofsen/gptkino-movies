@@ -1,6 +1,6 @@
 # Thriller
 
-[All lists](../../README.md) · [gptkino.com](https://gptkino.com/)
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
 
 1. [The Dark Knight](https://gptkino.com/watch/ktb9k-the-dark-knight-2022/) (2008) · Christopher Nolan
 2. [Inception](https://gptkino.com/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
@@ -52,3 +52,53 @@
 48. [X-Men: Days of Future Past](https://gptkino.com/watch/z26ts-x-men-days-of-future-past-2014/) (2014) · Bryan Singer
 49. [Fargo](https://gptkino.com/watch/4wdjq-fargo-1996/) (1996) · Ethan Coen, Joel Coen
 50. [World War Z](https://gptkino.com/watch/rgpq8-world-war-z-2013/) (2013) · Marc Forster
+51. [The Amazing Spider-Man](https://gptkino.com/watch/kzk82-the-amazing-spider-man-2012/) (2012) · Marc Webb
+52. [Blade Runner 2049](https://gptkino.com/watch/962fb-blade-runner-2049-2017/) (2017) · Denis Villeneuve
+53. [Drive](https://gptkino.com/watch/9mbzn-drive-2012/) (2011) · Nicolas Winding Refn
+54. [Casino Royale](https://gptkino.com/watch/sgkxt-casino-royale-2006/) (2006) · Martin Campbell
+55. [District 9](https://gptkino.com/watch/wtjkh-district-9-2009/) (2009) · Neill Blomkamp
+56. [Oldboy](https://gptkino.com/watch/9w9jr-oldboy-2005/) (2003) · Park Chan-wook
+57. [The Hateful Eight](https://gptkino.com/watch/rx5c6-the-hateful-eight-2016/) (2015) · Quentin Tarantino
+58. [Spider-Man 3](https://gptkino.com/watch/7rd6w-spider-man-3-2007/) (2007) · Sam Raimi
+59. [There Will Be Blood](https://gptkino.com/watch/hjbsf-there-will-be-blood-2008/) (2007) · Paul Thomas Anderson
+60. [Tenet](https://gptkino.com/watch/27dwm-tenet-2020/) (2020) · Christopher Nolan
+61. [It](https://gptkino.com/watch/wfpsr-2017-tt1396484/) (2017) · Andy Muschietti
+62. [Prometheus](https://gptkino.com/watch/53fvg-prometheus-2012/) (2012) · Ridley Scott
+63. [The Bourne Ultimatum](https://gptkino.com/watch/pnn56-the-bourne-ultimatum-2007/) (2007) · Paul Greengrass
+64. [Nightcrawler](https://gptkino.com/watch/wgp39-nightcrawler-2014/) (2014) · Dan Gilroy
+65. [Taken](https://gptkino.com/watch/kz5rj-taken-2009/) (2008) · Pierre Morel
+66. [The Matrix Reloaded](https://gptkino.com/watch/8qwb3-the-matrix-reloaded-2003/) (2003) · Lana Wachowski, Lilly Wachowski
+67. [Argo](https://gptkino.com/watch/fhhqn-argo-2012/) (2012) · Ben Affleck
+68. [A Quiet Place](https://gptkino.com/watch/3qgj6-a-quiet-place-2018/) (2018) · John Krasinski
+69. [L.A. Confidential](https://gptkino.com/watch/gfm9j-l-a-confidential-1997/) (1997) · Curtis Hanson
+70. [Limitless](https://gptkino.com/watch/97wf4-limitless-2011/) (2011) · Neil Burger
+71. [Independence Day](https://gptkino.com/watch/mgqvq-independence-day-1996/) (1996) · Roland Emmerich
+72. [The Conjuring](https://gptkino.com/watch/rspr7-the-conjuring-2013/) (2013) · James Wan
+73. [Split](https://gptkino.com/watch/54dc9-split-2016/) (2016) · M. Night Shyamalan
+74. [Blood Diamond](https://gptkino.com/watch/mb2nr-blood-diamond-2007/) (2006) · Edward Zwick
+75. [Casino](https://gptkino.com/watch/mq8jh-casino-1996/) (1995) · Martin Scorsese
+76. [Minority Report](https://gptkino.com/watch/vjxss-minority-report-2002/) (2002) · Steven Spielberg
+77. [The Bourne Identity](https://gptkino.com/watch/vfx2t-the-bourne-identity-2002/) (2002) · Doug Liman
+78. [Venom](https://gptkino.com/watch/td8fq-venom-2018/) (2018) · Ruben Fleischer
+79. [The Amazing Spider-Man 2](https://gptkino.com/watch/pc4sg-the-amazing-spider-man-2-2014/) (2014) · Marc Webb
+80. [Oblivion](https://gptkino.com/watch/c5vvk-oblivion-2013/) (2013) · Joseph Kosinski
+81. [Source Code](https://gptkino.com/watch/p6ftt-source-code-2011/) (2011) · Duncan Jones
+82. [John Wick: Chapter 2](https://gptkino.com/watch/qdq4f-john-wick-chapter-2-2017/) (2017) · Chad Stahelski
+83. [The Maze Runner](https://gptkino.com/watch/47zp2-the-maze-runner-2014/) (2014) · Wes Ball
+84. [Children of Men](https://gptkino.com/watch/hknm3-children-of-men-2007/) (2006) · Alfonso Cuarón
+85. [Mission: Impossible – Ghost Protocol](https://gptkino.com/watch/dpn7g-mission-impossible-ghost-protocol-2011/) (2011) · Brad Bird
+86. [Sicario](https://gptkino.com/watch/3q3kn-sicario-2015/) (2015) · Denis Villeneuve
+87. [Bullet Train](https://gptkino.com/watch/z8g89-bullet-train-2022/) (2022) · David Leitch
+88. [Sinners](https://gptkino.com/watch/8k2mc-sinners-2025/) (2025) · Ryan Coogler
+89. [The Thing](https://gptkino.com/watch/7jc2f-the-thing-1982/) (1982) · John Carpenter
+90. [Glass Onion: A Knives Out Mystery](https://gptkino.com/watch/t3288-glass-onion-a-knives-out-mystery-2022/) (2022) · Rian Johnson
+91. [The Girl with the Dragon Tattoo](https://gptkino.com/watch/fgc36-the-girl-with-the-dragon-tattoo-2012/) (2011) · David Fincher
+92. [Training Day](https://gptkino.com/watch/c8c2q-training-day-2001/) (2001) · Antoine Fuqua
+93. [Mission: Impossible](https://gptkino.com/watch/92b3w-mission-impossible-1996/) (1996) · Brian De Palma
+94. [The Menu](https://gptkino.com/watch/66xj7-the-menu-2022/) (2022) · Mark Mylod
+95. [Divergent](https://gptkino.com/watch/scc9g-divergent-2014/) (2014) · Neil Burger
+96. [Captain Phillips](https://gptkino.com/watch/rfchv-captain-phillips-2013/) (2013) · Paul Greengrass
+97. [The Bourne Supremacy](https://gptkino.com/watch/588ws-the-bourne-supremacy-2004/) (2004) · Paul Greengrass
+98. [War of the Worlds](https://gptkino.com/watch/fc8bv-war-of-the-worlds-2005/) (2005) · Steven Spielberg
+99. [Predator](https://gptkino.com/watch/dj849-predator-1987/) (1987) · John McTiernan
+100. [Passengers](https://gptkino.com/watch/wp3c2-passengers-2015/) (2015) · Morten Tyldum

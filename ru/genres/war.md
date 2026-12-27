@@ -1,6 +1,6 @@
-# Военные фильмы
+# Военный
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Бесславные ублюдки](https://gptkino.com/ru/watch/t2495-inglourious-basterds-2009/) (2009) · Quentin Tarantino
 2. [Спасти рядового Райана](https://gptkino.com/ru/watch/3pdsg-saving-private-ryan-1998/) (1998) · Steven Spielberg
@@ -52,3 +52,53 @@
 48. [Операция «Валькирия»](https://gptkino.com/ru/watch/dz862-valkyrie-2008/) (2008) · Bryan Singer
 49. [Морской бой](https://gptkino.com/ru/watch/9tfkj-battleship-2012/) (2012) · Peter Berg
 50. [Хозяин морей: На краю земли](https://gptkino.com/ru/watch/h4kwg-master-and-commander-the-far-side-of-the-world-2003/) (2003) · Peter Weir
+51. [Война будущего](https://gptkino.com/ru/watch/zbqbh-the-tomorrow-war-2021/) (2021) · Chris McKay
+52. [Рэмбо IV](https://gptkino.com/ru/watch/h63bw-rambo-2008/) (2008) · Sylvester Stallone
+53. [Тёмные времена](https://gptkino.com/ru/watch/86zv4-darkest-hour-2017/) (2017) · Joe Wright
+54. [Охота за «Красным октябрём»](https://gptkino.com/ru/watch/6m5gc-the-hunt-for-red-october-1990/) (1990) · John McTiernan
+55. [Морпехи](https://gptkino.com/ru/watch/pvr2w-jarhead-2006/) (2005) · Sam Mendes
+56. [Переводчик](https://gptkino.com/ru/watch/rfbxt-guy-ritchies-the-covenant-2023/) (2023) · Guy Ritchie
+57. [Английский пациент](https://gptkino.com/ru/watch/pmndt-the-english-patient-1996/) (1996) · Anthony Minghella
+58. [Тонкая красная линия](https://gptkino.com/ru/watch/rz9mz-the-thin-red-line-1999/) (1998) · Terrence Malick
+59. [Последний из могикан](https://gptkino.com/ru/watch/t92d8-the-last-of-the-mohicans-1992/) (1992) · Michael Mann
+60. [Легенды осени](https://gptkino.com/ru/watch/sk6qn-legends-of-the-fall-1995/) (1994) · Edward Zwick
+61. [День независимости: Возрождение](https://gptkino.com/ru/watch/wrqdx-independence-day-resurgence-2016/) (2016) · Roland Emmerich
+62. [Несломленный](https://gptkino.com/ru/watch/7c7v3-unbroken-2015/) (2014) · Анджелина Джоли
+63. [Зона интересов](https://gptkino.com/ru/watch/nq7ds-the-zone-of-interest-2024/) (2023) · Jonathan Glazer
+64. [Наполеон](https://gptkino.com/ru/watch/sj6fp-napoleon-2023/) (2023) · Ridley Scott
+65. [Инопланетное вторжение: Битва за Лос-Анджелес](https://gptkino.com/ru/watch/d8cw8-battle-los-angeles-2011/) (2011) · Jonathan Liebesman
+66. [Коммандо](https://gptkino.com/ru/watch/77f46-commando-1986/) (1985) · Mark L. Lester
+67. [Три короля](https://gptkino.com/ru/watch/39gcb-three-kings-2000/) (1999) · David O. Russell
+68. [Отряд «Америка»: Всемирная полиция](https://gptkino.com/ru/watch/dvv3k-team-america-world-police-2004/) (2004) · Trey Parker
+69. [Александр](https://gptkino.com/ru/watch/7sr5w-alexander-2005/) (2004) · Oliver Stone
+70. [Король Артур](https://gptkino.com/ru/watch/7ks4g-king-arthur-2004/) (2004) · Antoine Fuqua
+71. [13 часов: Тайные солдаты Бенгази](https://gptkino.com/ru/watch/qbj55-13-hours-the-secret-soldiers-of-benghazi-2016/) (2016) · Michael Bay
+72. [Союзники](https://gptkino.com/ru/watch/v59ww-allied-2016/) (2016) · Robert Zemeckis
+73. [Министерство неджентельменских дел](https://gptkino.com/ru/watch/bjh5f-the-ministry-of-ungentlemanly-warfare-2024/) (2024) · Guy Ritchie
+74. [Братья](https://gptkino.com/ru/watch/6jr53-brothers-2011/) (2009) · Jim Sheridan
+75. [Письма с Иводзимы](https://gptkino.com/ru/watch/wfbbn-letters-from-iwo-jima-2007/) (2006) · Clint Eastwood
+76. [Боевой конь](https://gptkino.com/ru/watch/654tw-war-horse-2012/) (2011) · Steven Spielberg
+77. [Семь лет в Тибете](https://gptkino.com/ru/watch/k7d4z-seven-years-in-tibet-1997/) (1997) · Jean-Jacques Annaud
+78. [Мулан](https://gptkino.com/ru/watch/nd8pz-mulan-2020/) (2020) · Niki Caro
+79. [Доброе утро, Вьетнам](https://gptkino.com/ru/watch/wqf2d-good-morning-vietnam-1988/) (1987) · Barry Levinson
+80. [Холодная гора](https://gptkino.com/ru/watch/hn69m-cold-mountain-2004/) (2003) · Anthony Minghella
+81. [Дорогой Джон](https://gptkino.com/ru/watch/mgv6x-dear-john-2010/) (2010) · Lasse Hallström
+82. [Вызов](https://gptkino.com/ru/watch/6kfzd-defiance-2009/) (2008) · Edward Zwick
+83. [Мы были солдатами](https://gptkino.com/ru/watch/hf7tg-we-were-soldiers-2002/) (2002) · Randall Wallace
+84. [Ран](https://gptkino.com/ru/watch/5zhfs-ran-1986/) (1985) · Akira Kurosawa
+85. [Слава](https://gptkino.com/ru/watch/wq2g2-glory-1990/) (1989) · Edward Zwick
+86. [Рэмбо III](https://gptkino.com/ru/watch/fbk5h-rambo-iii-1988/) (1988) · Peter MacDonald
+87. [Охотники за сокровищами](https://gptkino.com/ru/watch/b65wk-monuments-men-2014/) (2014) · George Clooney
+88. [Не брать живым](https://gptkino.com/ru/watch/234vz-green-zone-2010/) (2010) · Paul Greengrass
+89. [Воровка книг](https://gptkino.com/ru/watch/9hwvg-the-book-thief-2014/) (2013) · Brian Percival
+90. [Империя солнца](https://gptkino.com/ru/watch/dx8t9-empire-of-the-sun-1988/) (1987) · Steven Spielberg
+91. [Безумный спецназ](https://gptkino.com/ru/watch/d25p6-the-men-who-stare-at-goats-2010/) (2009) · Grant Heslov
+92. [Багровый прилив](https://gptkino.com/ru/watch/2jj73-crimson-tide-1995/) (1995) · Tony Scott
+93. [Грейхаунд](https://gptkino.com/ru/watch/tfrzh-greyhound-2020/) (2019) · Aaron Schneider
+94. [Слёзы солнца](https://gptkino.com/ru/watch/db8rf-tears-of-the-sun-2003/) (2003) · Antoine Fuqua
+95. [Флаги наших отцов](https://gptkino.com/ru/watch/dnqt4-flags-of-our-fathers-2007/) (2006) · Clint Eastwood
+96. [Австралия](https://gptkino.com/ru/watch/qgkzj-australia-2008/) (2008) · Baz Luhrmann
+97. [Лестница Иакова](https://gptkino.com/ru/watch/q7gcc-jacobs-ladder-1990/) (1990) · Adrian Lyne
+98. [Иди и смотри](https://gptkino.com/ru/watch/jm728-come-and-see-1997/) (1985) · Elem Klimov
+99. [Путь домой](https://gptkino.com/ru/watch/ctndh-the-way-back-2012/) (2010) · Peter Weir
+100. [Рождённый четвёртого июля](https://gptkino.com/ru/watch/mxptf-born-on-the-fourth-of-july-1990/) (1989) · Oliver Stone

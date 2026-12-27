@@ -1,6 +1,6 @@
-# Детективы
+# Детектив
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Начало](https://gptkino.com/ru/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
 2. [Семь](https://gptkino.com/ru/watch/srwc2-seven-1995/) (1995) · David Fincher
@@ -52,3 +52,53 @@
 48. [Крик](https://gptkino.com/ru/watch/b78qq-scream-1997/) (1996) · Wes Craven
 49. [Адвокат дьявола](https://gptkino.com/ru/watch/q63vq-the-devils-advocate-1998/) (1997) · Taylor Hackford
 50. [С широко закрытыми глазами](https://gptkino.com/ru/watch/65wk8-eyes-wide-shut-1999/) (1999) · Stanley Kubrick
+51. [Двенадцать друзей Оушена](https://gptkino.com/ru/watch/6dvwm-oceans-twelve-2004/) (2004) · Steven Soderbergh
+52. [Малхолланд-драйв](https://gptkino.com/ru/watch/g97mt-mulholland-drive-2002/) (2001) · David Lynch
+53. [Другие](https://gptkino.com/ru/watch/8pg2b-the-others-2001/) (2001) · Alejandro Amenábar
+54. [Орудия](https://gptkino.com/ru/watch/ph7wm-weapons-2025/) (2025) · Zach Cregger
+55. [Славные парни](https://gptkino.com/ru/watch/sp2wc-the-nice-guys-2016/) (2016) · Shane Black
+56. [Знаки](https://gptkino.com/ru/watch/6356x-signs-2002/) (2002) · M. Night Shyamalan
+57. [Сонная Лощина](https://gptkino.com/ru/watch/3nrmk-sleepy-hollow-2000/) (1999) · Tim Burton
+58. [Ограбление по-итальянски](https://gptkino.com/ru/watch/w2rc6-the-italian-job-2003/) (2003) · F. Gary Gray
+59. [Звонок](https://gptkino.com/ru/watch/8x4pf-the-ring-2003/) (2002) · Gore Verbinski
+60. [Иллюзионист](https://gptkino.com/ru/watch/z23qn-the-illusionist-2006/) (2006) · Neil Burger
+61. [Расплата](https://gptkino.com/ru/watch/5pqfs-the-accountant-2016/) (2016) · Gavin O'Connor
+62. [Облачный атлас](https://gptkino.com/ru/watch/wpjz4-cloud-atlas-2012/) (2012) · Lilly Wachowski, Lana Wachowski
+63. [Супер 8](https://gptkino.com/ru/watch/nrc9p-super-8-2011/) (2011) · J. J. Abrams
+64. [Стрелок](https://gptkino.com/ru/watch/33vtw-shooter-2007/) (2007) · Antoine Fuqua
+65. [Астрал](https://gptkino.com/ru/watch/ctr9q-insidious-2011/) (2010) · James Wan
+66. [Иллюзия обмана 2](https://gptkino.com/ru/watch/8hn9x-now-you-see-me-2-2016/) (2016) · Jon M. Chu
+67. [Ведьма](https://gptkino.com/ru/watch/b7gf7-the-witch-2016/) (2015) · Robert Eggers
+68. [Бессонница](https://gptkino.com/ru/watch/529w3-insomnia-2002/) (2002) · Christopher Nolan
+69. [Хранитель времени](https://gptkino.com/ru/watch/q5zbp-hugo-2012/) (2011) · Martin Scorsese
+70. [Солт](https://gptkino.com/ru/watch/n25qz-salt-2010/) (2010) · Phillip Noyce
+71. [Доказательство смерти](https://gptkino.com/ru/watch/zzgwz-death-proof-2007/) (2007) · Quentin Tarantino
+72. [Ангелы и демоны](https://gptkino.com/ru/watch/zjfq4-angels-demons-2009/) (2009) · Ron Howard
+73. [Синистер](https://gptkino.com/ru/watch/jkh4d-sinister-2012/) (2012) · Scott Derrickson
+74. [Убийство в Восточном экспрессе](https://gptkino.com/ru/watch/nbdn2-murder-on-the-orient-express-2017/) (2017) · Kenneth Branagh
+75. [Ведьма из Блэр: Курсовая с того света](https://gptkino.com/ru/watch/bmxv7-the-blair-witch-project-1999/) (1999) · Eduardo Sánchez, Daniel Myrick
+76. [Ветреная река](https://gptkino.com/ru/watch/2n7xx-wind-river-2018/) (2017) · Taylor Sheridan
+77. [Ганнибал](https://gptkino.com/ru/watch/d98pb-hannibal-2001-tt0212985/) (2001) · Ridley Scott
+78. [Бегущий в лабиринте: Испытание огнём](https://gptkino.com/ru/watch/fg5bn-maze-runner-the-scorch-trials-2015/) (2015) · Wes Ball
+79. [Прощай, детка, прощай](https://gptkino.com/ru/watch/sjqzj-gone-baby-gone-2007/) (2007) · Ben Affleck
+80. [Ван Хельсинг](https://gptkino.com/ru/watch/rbmhf-van-helsing-2004/) (2004) · Stephen Sommers
+81. [Стекло](https://gptkino.com/ru/watch/rx9hn-glass-2019/) (2019) · M. Night Shyamalan
+82. [Телефонная будка](https://gptkino.com/ru/watch/f88jw-phone-booth-2003/) (2002) · Joel Schumacher
+83. [Таинственный лес](https://gptkino.com/ru/watch/3338b-the-village-2004/) (2004) · M. Night Shyamalan
+84. [Идентификация](https://gptkino.com/ru/watch/fkqxj-identity-2003/) (2003) · James Mangold
+85. [Семь психопатов](https://gptkino.com/ru/watch/93533-seven-psychopaths-2012/) (2012) · Martin McDonagh
+86. [Конклав](https://gptkino.com/ru/watch/5fvx4-conclave-2025/) (2024) · Edward Berger
+87. [Воздушный маршал](https://gptkino.com/ru/watch/4fcrw-non-stop-2014/) (2014) · Jaume Collet-Serra
+88. [Ночные игры](https://gptkino.com/ru/watch/s5jqt-game-night-2018/) (2018) · Jonathan Goldstein, John Francis Daley
+89. [Дитя тьмы](https://gptkino.com/ru/watch/f5x6p-orphan-2009/) (2009) · Jaume Collet-Serra
+90. [Порок на экспорт](https://gptkino.com/ru/watch/8r4z6-eastern-promises-2007/) (2007) · David Cronenberg
+91. [Воспоминания об убийстве](https://gptkino.com/ru/watch/q7vqx-memories-of-murder-2005/) (2003) · Bong Joon-ho
+92. [Неизвестный](https://gptkino.com/ru/watch/vc7gc-unknown-2011-tt1401152/) (2011) · Jaume Collet-Serra
+93. [Подмена](https://gptkino.com/ru/watch/v49kh-changeling-2009/) (2008) · Clint Eastwood
+94. [Мизери](https://gptkino.com/ru/watch/z8wqn-misery-1991/) (1990) · Rob Reiner
+95. [Мама!](https://gptkino.com/ru/watch/7m9w6-mother-2017/) (2017) · Darren Aronofsky
+96. [Прирождённые убийцы](https://gptkino.com/ru/watch/qxvn2-natural-born-killers-1994/) (1994) · Oliver Stone
+97. [Достать ножи: Воскрешение покойника](https://gptkino.com/ru/watch/j67sv-wake-up-dead-man-2025/) (2025) · Rian Johnson
+98. [Закулисье реальности](https://gptkino.com/ru/watch/pff2x-backrooms-2026/) (2026) · Kane Parsons
+99. [Пожары](https://gptkino.com/ru/watch/cv4zv-incendies-2010/) (2010) · Denis Villeneuve
+100. [Знамение](https://gptkino.com/ru/watch/bznwk-knowing-2009/) (2009) · Alex Proyas

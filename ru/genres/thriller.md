@@ -1,6 +1,6 @@
-# Триллеры
+# Триллер
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Тёмный рыцарь](https://gptkino.com/ru/watch/ktb9k-the-dark-knight-2022/) (2008) · Christopher Nolan
 2. [Начало](https://gptkino.com/ru/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
@@ -52,3 +52,53 @@
 48. [Люди Икс: Дни минувшего будущего](https://gptkino.com/ru/watch/z26ts-x-men-days-of-future-past-2014/) (2014) · Bryan Singer
 49. [Фарго](https://gptkino.com/ru/watch/4wdjq-fargo-1996/) (1996) · Ethan Coen, Joel Coen
 50. [Война миров Z](https://gptkino.com/ru/watch/rgpq8-world-war-z-2013/) (2013) · Marc Forster
+51. [Новый Человек-паук](https://gptkino.com/ru/watch/kzk82-the-amazing-spider-man-2012/) (2012) · Marc Webb
+52. [Бегущий по лезвию 2049](https://gptkino.com/ru/watch/962fb-blade-runner-2049-2017/) (2017) · Denis Villeneuve
+53. [Драйв](https://gptkino.com/ru/watch/9mbzn-drive-2012/) (2011) · Nicolas Winding Refn
+54. [Казино «Рояль»](https://gptkino.com/ru/watch/sgkxt-casino-royale-2006/) (2006) · Martin Campbell
+55. [Район № 9](https://gptkino.com/ru/watch/wtjkh-district-9-2009/) (2009) · Neill Blomkamp
+56. [Олдбой](https://gptkino.com/ru/watch/9w9jr-oldboy-2005/) (2003) · Park Chan-wook
+57. [Омерзительная восьмёрка](https://gptkino.com/ru/watch/rx5c6-the-hateful-eight-2016/) (2015) · Quentin Tarantino
+58. [Человек-паук 3: Враг в отражении](https://gptkino.com/ru/watch/7rd6w-spider-man-3-2007/) (2007) · Sam Raimi
+59. [Нефть](https://gptkino.com/ru/watch/hjbsf-there-will-be-blood-2008/) (2007) · Paul Thomas Anderson
+60. [Довод](https://gptkino.com/ru/watch/27dwm-tenet-2020/) (2020) · Christopher Nolan
+61. [Оно](https://gptkino.com/ru/watch/wfpsr-2017-tt1396484/) (2017) · Andy Muschietti
+62. [Прометей](https://gptkino.com/ru/watch/53fvg-prometheus-2012/) (2012) · Ridley Scott
+63. [Ультиматум Борна](https://gptkino.com/ru/watch/pnn56-the-bourne-ultimatum-2007/) (2007) · Paul Greengrass
+64. [Стрингер](https://gptkino.com/ru/watch/wgp39-nightcrawler-2014/) (2014) · Dan Gilroy
+65. [Заложница](https://gptkino.com/ru/watch/kz5rj-taken-2009/) (2008) · Pierre Morel
+66. [Матрица: Перезагрузка](https://gptkino.com/ru/watch/8qwb3-the-matrix-reloaded-2003/) (2003) · Lana Wachowski, Lilly Wachowski
+67. [Операция «Арго»](https://gptkino.com/ru/watch/fhhqn-argo-2012/) (2012) · Ben Affleck
+68. [Тихое место](https://gptkino.com/ru/watch/3qgj6-a-quiet-place-2018/) (2018) · John Krasinski
+69. [Секреты Лос-Анджелеса](https://gptkino.com/ru/watch/gfm9j-l-a-confidential-1997/) (1997) · Curtis Hanson
+70. [Области тьмы](https://gptkino.com/ru/watch/97wf4-limitless-2011/) (2011) · Neil Burger
+71. [День независимости](https://gptkino.com/ru/watch/mgqvq-independence-day-1996/) (1996) · Roland Emmerich
+72. [Заклятие](https://gptkino.com/ru/watch/rspr7-the-conjuring-2013/) (2013) · James Wan
+73. [Сплит](https://gptkino.com/ru/watch/54dc9-split-2016/) (2016) · M. Night Shyamalan
+74. [Кровавый алмаз](https://gptkino.com/ru/watch/mb2nr-blood-diamond-2007/) (2006) · Edward Zwick
+75. [Казино́](https://gptkino.com/ru/watch/mq8jh-casino-1996/) (1995) · Martin Scorsese
+76. [Особое мнение](https://gptkino.com/ru/watch/vjxss-minority-report-2002/) (2002) · Steven Spielberg
+77. [Идентификация Борна](https://gptkino.com/ru/watch/vfx2t-the-bourne-identity-2002/) (2002) · Doug Liman
+78. [Веном](https://gptkino.com/ru/watch/td8fq-venom-2018/) (2018) · Ruben Fleischer
+79. [Новый Человек-паук. Высокое напряжение](https://gptkino.com/ru/watch/pc4sg-the-amazing-spider-man-2-2014/) (2014) · Marc Webb
+80. [Обливион](https://gptkino.com/ru/watch/c5vvk-oblivion-2013/) (2013) · Joseph Kosinski
+81. [Исходный код](https://gptkino.com/ru/watch/p6ftt-source-code-2011/) (2011) · Duncan Jones
+82. [Джон Уик 2](https://gptkino.com/ru/watch/qdq4f-john-wick-chapter-2-2017/) (2017) · Chad Stahelski
+83. [Бегущий в лабиринте](https://gptkino.com/ru/watch/47zp2-the-maze-runner-2014/) (2014) · Wes Ball
+84. [Дитя человеческое](https://gptkino.com/ru/watch/hknm3-children-of-men-2007/) (2006) · Alfonso Cuarón
+85. [Миссия невыполнима: Протокол Фантом](https://gptkino.com/ru/watch/dpn7g-mission-impossible-ghost-protocol-2011/) (2011) · Brad Bird
+86. [Убийца](https://gptkino.com/ru/watch/3q3kn-sicario-2015/) (2015) · Denis Villeneuve
+87. [Быстрее пули](https://gptkino.com/ru/watch/z8g89-bullet-train-2022/) (2022) · David Leitch
+88. [Грешники](https://gptkino.com/ru/watch/8k2mc-sinners-2025/) (2025) · Ryan Coogler
+89. [Нечто](https://gptkino.com/ru/watch/7jc2f-the-thing-1982/) (1982) · John Carpenter
+90. [Достать ножи: Стеклянная луковица](https://gptkino.com/ru/watch/t3288-glass-onion-a-knives-out-mystery-2022/) (2022) · Rian Johnson
+91. [Девушка с татуировкой дракона](https://gptkino.com/ru/watch/fgc36-the-girl-with-the-dragon-tattoo-2012/) (2011) · David Fincher
+92. [Тренировочный день](https://gptkino.com/ru/watch/c8c2q-training-day-2001/) (2001) · Antoine Fuqua
+93. [Миссия невыполнима](https://gptkino.com/ru/watch/92b3w-mission-impossible-1996/) (1996) · Brian De Palma
+94. [Меню](https://gptkino.com/ru/watch/66xj7-the-menu-2022/) (2022) · Mark Mylod
+95. [Дивергент](https://gptkino.com/ru/watch/scc9g-divergent-2014/) (2014) · Neil Burger
+96. [Капитан Филлипс](https://gptkino.com/ru/watch/rfchv-captain-phillips-2013/) (2013) · Paul Greengrass
+97. [Превосходство Борна](https://gptkino.com/ru/watch/588ws-the-bourne-supremacy-2004/) (2004) · Paul Greengrass
+98. [Война миров](https://gptkino.com/ru/watch/fc8bv-war-of-the-worlds-2005/) (2005) · Steven Spielberg
+99. [Хищник](https://gptkino.com/ru/watch/dj849-predator-1987/) (1987) · John McTiernan
+100. [Пассажиры](https://gptkino.com/ru/watch/wp3c2-passengers-2015/) (2015) · Morten Tyldum

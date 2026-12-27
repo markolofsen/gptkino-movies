@@ -1,6 +1,6 @@
 # Приключения
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Начало](https://gptkino.com/ru/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
 2. [Интерстеллар](https://gptkino.com/ru/watch/qng3x-interstellar-2014/) (2014) · Christopher Nolan
@@ -52,3 +52,53 @@
 48. [Тор: Рагнарёк](https://gptkino.com/ru/watch/v5q3h-thor-ragnarok-2017/) (2017) · Taika Waititi
 49. [Топ Ган: Мэверик](https://gptkino.com/ru/watch/xr2rk-top-gun-maverick-2022/) (2022) · Joseph Kosinski
 50. [Как приручить дракона](https://gptkino.com/ru/watch/wk7zq-how-to-train-your-dragon-2010/) (2010) · Dean DeBlois, Chris Sanders
+51. [Доктор Стрэндж](https://gptkino.com/ru/watch/zvd94-doctor-strange-2016/) (2016) · Scott Derrickson
+52. [Индиана Джонс и последний крестовый поход](https://gptkino.com/ru/watch/8kr4c-indiana-jones-and-the-last-crusade-1989/) (1989) · Steven Spielberg
+53. [Стражи Галактики. Часть 2](https://gptkino.com/ru/watch/73fqq-guardians-of-the-galaxy-vol-2-2017/) (2017) · James Gunn
+54. [Чужие](https://gptkino.com/ru/watch/8d5k8-aliens-1986/) (1986) · James Cameron
+55. [Пираты Карибского моря: Сундук мертвеца](https://gptkino.com/ru/watch/m9z8v-pirates-of-the-caribbean-dead-mans-chest-2006/) (2006) · Gore Verbinski
+56. [Звёздные войны. Эпизод II: Атака клонов](https://gptkino.com/ru/watch/fpftg-star-wars-episode-ii-attack-of-the-clones-2002/) (2002) · George Lucas
+57. [Дюна: Часть вторая](https://gptkino.com/ru/watch/bwnj8-dune-part-two-2024/) (2024) · Denis Villeneuve
+58. [Человек-паук: Через вселенные](https://gptkino.com/ru/watch/fd4r6-spider-man-into-the-spider-verse-2019/) (2018) · Bob Persichetti, Rodney Rothman
+59. [Шрек](https://gptkino.com/ru/watch/qjwzd-shrek-2001/) (2001) · Vicky Jenson, Andrew Adamson
+60. [Схватка](https://gptkino.com/ru/watch/ktnn9-heat-1996/) (1995) · Michael Mann
+61. [Город грехов](https://gptkino.com/ru/watch/bthmg-sin-city-2005/) (2005) · Frank Miller, Robert Rodriguez
+62. [Человек-муравей](https://gptkino.com/ru/watch/5dhp2-ant-man-2015/) (2015) · Peyton Reed
+63. [Тор 2: Царство тьмы](https://gptkino.com/ru/watch/fs555-thor-the-dark-world-2013/) (2013) · Alan Taylor
+64. [Голодные игры: И вспыхнет пламя](https://gptkino.com/ru/watch/ptfcw-the-hunger-games-catching-fire-2013/) (2013) · Francis Lawrence
+65. [Война миров Z](https://gptkino.com/ru/watch/rgpq8-world-war-z-2013/) (2013) · Marc Forster
+66. [Гарри Поттер и узник Азкабана](https://gptkino.com/ru/watch/nds6q-harry-potter-and-the-prisoner-of-azkaban-2022/) (2004) · Alfonso Cuarón
+67. [Гарри Поттер и тайная комната](https://gptkino.com/ru/watch/69gnw-harry-potter-and-the-chamber-of-secrets-2003/) (2002) · Chris Columbus
+68. [Гарри Поттер и Кубок огня](https://gptkino.com/ru/watch/67nc9-harry-potter-and-the-goblet-of-fire-2022/) (2005) · Mike Newell
+69. [Один дома](https://gptkino.com/ru/watch/3g22v-home-alone-1990/) (1990) · Chris Columbus
+70. [Отряд самоубийц](https://gptkino.com/ru/watch/6s3np-suicide-squad-2016/) (2016) · David Ayer
+71. [Хоббит: Пустошь Смауга](https://gptkino.com/ru/watch/zcwqv-the-hobbit-the-desolation-of-smaug-2013/) (2013) · Peter Jackson
+72. [Казино «Рояль»](https://gptkino.com/ru/watch/sgkxt-casino-royale-2006/) (2006) · Martin Campbell
+73. [Район № 9](https://gptkino.com/ru/watch/wtjkh-district-9-2009/) (2009) · Neill Blomkamp
+74. [Пираты Карибского моря: На краю света](https://gptkino.com/ru/watch/sj753-pirates-of-the-caribbean-at-worlds-end-2007/) (2007) · Gore Verbinski
+75. [Чудо-женщина](https://gptkino.com/ru/watch/fgdwp-wonder-woman-2017/) (2017) · Patty Jenkins
+76. [Мир юрского периода](https://gptkino.com/ru/watch/h3w79-jurassic-world-2015/) (2015) · Colin Trevorrow
+77. [Тайна Коко](https://gptkino.com/ru/watch/7hxvz-coco-2018/) (2017) · Adrian Molina, Lee Unkrich
+78. [Звёздные войны: Последние джедаи](https://gptkino.com/ru/watch/2bvsh-star-wars-episode-viii-the-last-jedi-2018/) (2017) · Rian Johnson
+79. [Шерлок Холмс](https://gptkino.com/ru/watch/nhc8w-sherlock-holmes-2009/) (2009) · Guy Ritchie
+80. [Барби](https://gptkino.com/ru/watch/f6c82-barbie-2023/) (2023) · Greta Gerwig
+81. [Прометей](https://gptkino.com/ru/watch/53fvg-prometheus-2012/) (2012) · Ridley Scott
+82. [Жизнь Пи](https://gptkino.com/ru/watch/62fpr-life-of-pi-2012/) (2012) · Ang Lee
+83. [Малыш на драйве](https://gptkino.com/ru/watch/5zszc-baby-driver-2017/) (2017) · Edgar Wright
+84. [Изгой](https://gptkino.com/ru/watch/jcr5p-cast-away-2001/) (2000) · Robert Zemeckis
+85. [Человек-паук: Вдали от дома](https://gptkino.com/ru/watch/3j2bg-spider-man-far-from-home-2019/) (2019) · Jon Watts
+86. [Одиннадцать друзей Оушена](https://gptkino.com/ru/watch/pspnk-oceans-eleven-2002/) (2001) · Steven Soderbergh
+87. [Гарри Поттер и Дары Смерти. Часть 1](https://gptkino.com/ru/watch/gz6f6-harry-potter-and-the-deathly-hallows-part-1-2010/) (2010) · David Yates
+88. [Капитан Марвел](https://gptkino.com/ru/watch/xjdrk-captain-marvel-2019/) (2019) · Ryan Fleck, Anna Boden
+89. [День независимости](https://gptkino.com/ru/watch/mgqvq-independence-day-1996/) (1996) · Roland Emmerich
+90. [Зверополис](https://gptkino.com/ru/watch/rv4cp-zootopia-2016/) (2016) · Jared Bush, Byron Howard
+91. [Аватар: Путь воды](https://gptkino.com/ru/watch/48zrb-avatar-the-way-of-water-2025/) (2022) · James Cameron
+92. [Одиссея](https://gptkino.com/ru/watch/fvmg2-the-odyssey-2026/) (2026) · Christopher Nolan
+93. [Звёздный путь](https://gptkino.com/ru/watch/x59wx-star-trek-2009/) (2009) · J. J. Abrams
+94. [Проект «Конец света»](https://gptkino.com/ru/watch/hw22m-project-hail-mary-2026/) (2026) · Christopher Miller, Phil Lord
+95. [Кровавый алмаз](https://gptkino.com/ru/watch/mb2nr-blood-diamond-2007/) (2006) · Edward Zwick
+96. [Хоббит: Битва пяти воинств](https://gptkino.com/ru/watch/fzgjg-the-hobbit-the-battle-of-the-five-armies-2014/) (2014) · Peter Jackson
+97. [Пираты Карибского моря: На странных берегах](https://gptkino.com/ru/watch/9tb2c-pirates-of-the-caribbean-on-stranger-tides-2011/) (2011) · Rob Marshall
+98. [Кунг-фу панда](https://gptkino.com/ru/watch/zrpzd-kung-fu-panda-2008/) (2008) · John Stevenson, Mark Osborne
+99. [Невероятный Халк](https://gptkino.com/ru/watch/vgk4j-the-incredible-hulk-2008/) (2008) · Louis Leterrier
+100. [Ледниковый период](https://gptkino.com/ru/watch/2pc56-ice-age-2008/) (2002) · Carlos Saldanha, Chris Wedge

@@ -1,6 +1,6 @@
-# Russian films
+# Russia
 
-[All lists](../../README.md) · [gptkino.com](https://gptkino.com/)
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
 
 1. [Wanted](https://gptkino.com/watch/992bs-wanted-2008/) (2008) · Timur Bekmambetov
 2. [Hardcore Henry](https://gptkino.com/watch/467hv-hardcore-henry-2015/) (2015) · Ilya Naishuller
@@ -52,3 +52,53 @@
 48. [Bumer](https://gptkino.com/watch/7w9f5-bumer-2003/) (2003) · Pyotr Buslov
 49. [The Silver Skates](https://gptkino.com/watch/rw6gx-the-silver-skates-2020/) (2020) · Michael Lockshin
 50. [The Admiral](https://gptkino.com/watch/f82wm-the-admiral-2009/) (2008) · Andrei Kravchuk
+51. [As Far as My Feet Will Carry Me](https://gptkino.com/watch/w92f9-as-far-as-my-feet-will-carry-me-2001/) (2001) · Hardy Martins
+52. [First Time](https://gptkino.com/watch/bxb9c-first-time-2017/) (2017) · Dmitry Kiselyov
+53. [Metro](https://gptkino.com/watch/tf9s9-metro-2013/) (2013) · Anton Megerdichev
+54. [Summertime](https://gptkino.com/watch/r7ksf-summertime-2018/) (2018) · Kirill Serebrennikov
+55. [Profile](https://gptkino.com/watch/g6nwz-profile-2018/) (2018) · Timur Bekmambetov
+56. [Mute Witness](https://gptkino.com/watch/7nb23-mute-witness-1995/) (1995) · Anthony Waller
+57. [The Cut](https://gptkino.com/watch/6pwc2-the-cut-2014/) (2014) · Fatih Akin
+58. [The Cuckoo](https://gptkino.com/watch/9nqn2-the-cuckoo-2002/) (2002) · Aleksandr Rogozhkin
+59. [The Master and Margarita](https://gptkino.com/watch/s2rf3-the-master-and-margarita-2024/) (2024) · Michael Lockshin
+60. [What Men Talk About](https://gptkino.com/watch/dhjbq-what-men-talk-about-2010/) (2010) · Dmitry Dyachenko
+61. [Red Army](https://gptkino.com/watch/qtx22-red-army-2014/) (2014) · Gabe Polsky
+62. [He's a Dragon](https://gptkino.com/watch/8rj3w-hes-a-dragon-2015/) (2015) · Indar Dzhendubaev
+63. [Hard to Be a God](https://gptkino.com/watch/2x5kk-hard-to-be-a-god-2013/) (2013) · Aleksei Yuryevich German
+64. [Invasion](https://gptkino.com/watch/pvdsz-invasion-2020/) (2020) · Fyodor Bondarchuk
+65. [How I Ended This Summer](https://gptkino.com/watch/mqmmg-how-i-ended-this-summer-2010/) (2010) · Alexei Popogrebski
+66. [Viy](https://gptkino.com/watch/v6jxc-viy-2014/) (2014) · Oleg Stepchenko
+67. [Kola Superdeep](https://gptkino.com/watch/32qzv-kola-superdeep-2020/) (2020) · Arseny Syukhin
+68. [Arrhythmia](https://gptkino.com/watch/htv8w-arrhythmia-2017/) (2017) · Boris Khlebnikov
+69. [Legenda No. 17](https://gptkino.com/watch/73km8-legenda-no-17-2013/) (2013) · Nikolai Lebedev
+70. [Serf](https://gptkino.com/watch/xnv44-serf-2019/) (2019) · Klim Shipenko
+71. [Flight Crew](https://gptkino.com/watch/wpdf6-flight-crew-2016/) (2016) · Nikolai Lebedev
+72. [Panfilov's 28 Men](https://gptkino.com/watch/b5mdq-panfilovs-28-men-2016/) (2016) · Andrey Shalopa, Kim Druzhinin
+73. [Dear Comrades](https://gptkino.com/watch/nws2n-dear-comrades-2020/) (2020) · Andrei Konchalovsky
+74. [AK-47](https://gptkino.com/watch/x5kxx-ak-47-2020/) (2020) · Konstantin Buslov
+75. [The Student](https://gptkino.com/watch/g5ctg-the-student-2016/) (2016) · Kirill Serebrennikov
+76. [Anna Karenina](https://gptkino.com/watch/wk67q-anna-karenina-1997/) (1997) · Bernard Rose
+77. [The Geographer Drank His Globe Away](https://gptkino.com/watch/fvj7m-the-geographer-drank-his-globe-away-2013/) (2013) · Alexander Veledinski
+78. [War](https://gptkino.com/watch/4m62x-war-2002/) (2002) · Aleksei Balabanov
+79. [Sobibor](https://gptkino.com/watch/n665x-sobibor-2018/) (2018) · Konstantin Khabensky
+80. [Why Don't You Just Die!](https://gptkino.com/watch/k8zzj-why-dont-you-just-die-2018/) (2018) · Kirill Sokolov
+81. [The Inhabited Island](https://gptkino.com/watch/wbc7s-the-inhabited-island-2008/) (2008) · Fyodor Bondarchuk
+82. [The Voroshilov Shooter](https://gptkino.com/watch/c3x5m-the-voroshilov-shooter-1999/) (1999) · Stanislav Govorukhin
+83. [Going Vertical](https://gptkino.com/watch/rsz9g-going-vertical-2017/) (2017) · Anton Megerdichev
+84. [Faust (2011 film)](https://gptkino.com/watch/wk397-faust-2011-film-2011/) (2011) · Alexander Sokurov
+85. [The Thief](https://gptkino.com/watch/52bph-the-thief-1999/) (1997) · Pavel Chukhray
+86. [Black Lightning](https://gptkino.com/watch/z797h-black-lightning-2009/) (2009) · Dmitry Kiselyov, Aleksandr Voytinskiy
+87. [Stilyagi](https://gptkino.com/watch/gsg6f-stilyagi-2008/) (2008) · Valery Todorovsky
+88. [Viking](https://gptkino.com/watch/n6skc-viking-2016/) (2016) · Andrei Kravchuk
+89. [Under the Sun](https://gptkino.com/watch/9jg6m-under-the-sun-2015/) (2015) · Vitaly Mansky
+90. [White Tiger](https://gptkino.com/watch/ztc4c-white-tiger-2012/) (2012) · Karen Shakhnazarov
+91. [The Major](https://gptkino.com/watch/7c4k2-the-major-2013/) (2013) · Yuri Bykov
+92. [Secret Magic Control Agency](https://gptkino.com/watch/7g5f7-secret-magic-control-agency-2021/) (2021) · Aleksey Tsitsilin
+93. [Inadequate people](https://gptkino.com/watch/vt3vv-inadequate-people-2010/) (2010) · Roman Karimov
+94. [East/West](https://gptkino.com/watch/t22n6-east-west-1999/) (1999) · Régis Wargnier
+95. [Peculiarities of the National Hunt](https://gptkino.com/watch/2gq74-peculiarities-of-the-national-hunt-1996/) (1995) · Aleksandr Rogozhkin
+96. [The Turkish Gambit](https://gptkino.com/watch/kvsd8-the-turkish-gambit-2005/) (2005) · Dzhanik Fayziev
+97. [Of Freaks and Men](https://gptkino.com/watch/59wvf-of-freaks-and-men-1998/) (1998) · Aleksei Balabanov
+98. [Abigail](https://gptkino.com/watch/nwdhv-abigail-2019/) (2019) · Aleksandr Boguslavskiy
+99. [Prisoner of the Mountains](https://gptkino.com/watch/n68d4-prisoner-of-the-mountains-1998/) (1996) · Sergei Bodrov
+100. [Morphine](https://gptkino.com/watch/623tw-morphine-2008/) (2008) · Aleksei Balabanov

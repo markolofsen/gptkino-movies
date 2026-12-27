@@ -1,6 +1,6 @@
 # Mystery
 
-[All lists](../../README.md) · [gptkino.com](https://gptkino.com/)
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
 
 1. [Inception](https://gptkino.com/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
 2. [Seven](https://gptkino.com/watch/srwc2-seven-1995/) (1995) · David Fincher
@@ -52,3 +52,53 @@
 48. [Scream](https://gptkino.com/watch/b78qq-scream-1997/) (1996) · Wes Craven
 49. [The Devil's Advocate](https://gptkino.com/watch/q63vq-the-devils-advocate-1998/) (1997) · Taylor Hackford
 50. [Eyes Wide Shut](https://gptkino.com/watch/65wk8-eyes-wide-shut-1999/) (1999) · Stanley Kubrick
+51. [Ocean's Twelve](https://gptkino.com/watch/6dvwm-oceans-twelve-2004/) (2004) · Steven Soderbergh
+52. [Mulholland Drive](https://gptkino.com/watch/g97mt-mulholland-drive-2002/) (2001) · David Lynch
+53. [The Others](https://gptkino.com/watch/8pg2b-the-others-2001/) (2001) · Alejandro Amenábar
+54. [Weapons](https://gptkino.com/watch/ph7wm-weapons-2025/) (2025) · Zach Cregger
+55. [The Nice Guys](https://gptkino.com/watch/sp2wc-the-nice-guys-2016/) (2016) · Shane Black
+56. [Signs](https://gptkino.com/watch/6356x-signs-2002/) (2002) · M. Night Shyamalan
+57. [Sleepy Hollow](https://gptkino.com/watch/3nrmk-sleepy-hollow-2000/) (1999) · Tim Burton
+58. [The Italian Job](https://gptkino.com/watch/w2rc6-the-italian-job-2003/) (2003) · F. Gary Gray
+59. [The Ring](https://gptkino.com/watch/8x4pf-the-ring-2003/) (2002) · Gore Verbinski
+60. [The Illusionist](https://gptkino.com/watch/z23qn-the-illusionist-2006/) (2006) · Neil Burger
+61. [The Accountant](https://gptkino.com/watch/5pqfs-the-accountant-2016/) (2016) · Gavin O'Connor
+62. [Cloud Atlas](https://gptkino.com/watch/wpjz4-cloud-atlas-2012/) (2012) · Lilly Wachowski, Lana Wachowski
+63. [Super 8](https://gptkino.com/watch/nrc9p-super-8-2011/) (2011) · J. J. Abrams
+64. [Shooter](https://gptkino.com/watch/33vtw-shooter-2007/) (2007) · Antoine Fuqua
+65. [Insidious](https://gptkino.com/watch/ctr9q-insidious-2011/) (2010) · James Wan
+66. [Now You See Me 2](https://gptkino.com/watch/8hn9x-now-you-see-me-2-2016/) (2016) · Jon M. Chu
+67. [The Witch](https://gptkino.com/watch/b7gf7-the-witch-2016/) (2015) · Robert Eggers
+68. [Insomnia](https://gptkino.com/watch/529w3-insomnia-2002/) (2002) · Christopher Nolan
+69. [Hugo](https://gptkino.com/watch/q5zbp-hugo-2012/) (2011) · Martin Scorsese
+70. [Salt](https://gptkino.com/watch/n25qz-salt-2010/) (2010) · Phillip Noyce
+71. [Death Proof](https://gptkino.com/watch/zzgwz-death-proof-2007/) (2007) · Quentin Tarantino
+72. [Angels & Demons](https://gptkino.com/watch/zjfq4-angels-demons-2009/) (2009) · Ron Howard
+73. [Sinister](https://gptkino.com/watch/jkh4d-sinister-2012/) (2012) · Scott Derrickson
+74. [Murder on the Orient Express](https://gptkino.com/watch/nbdn2-murder-on-the-orient-express-2017/) (2017) · Kenneth Branagh
+75. [The Blair Witch Project](https://gptkino.com/watch/bmxv7-the-blair-witch-project-1999/) (1999) · Eduardo Sánchez, Daniel Myrick
+76. [Wind River](https://gptkino.com/watch/2n7xx-wind-river-2018/) (2017) · Taylor Sheridan
+77. [Hannibal](https://gptkino.com/watch/d98pb-hannibal-2001-tt0212985/) (2001) · Ridley Scott
+78. [Maze Runner: The Scorch Trials](https://gptkino.com/watch/fg5bn-maze-runner-the-scorch-trials-2015/) (2015) · Wes Ball
+79. [Gone Baby Gone](https://gptkino.com/watch/sjqzj-gone-baby-gone-2007/) (2007) · Ben Affleck
+80. [Van Helsing](https://gptkino.com/watch/rbmhf-van-helsing-2004/) (2004) · Stephen Sommers
+81. [Glass](https://gptkino.com/watch/rx9hn-glass-2019/) (2019) · M. Night Shyamalan
+82. [Phone Booth](https://gptkino.com/watch/f88jw-phone-booth-2003/) (2002) · Joel Schumacher
+83. [The Village](https://gptkino.com/watch/3338b-the-village-2004/) (2004) · M. Night Shyamalan
+84. [Identity](https://gptkino.com/watch/fkqxj-identity-2003/) (2003) · James Mangold
+85. [Seven Psychopaths](https://gptkino.com/watch/93533-seven-psychopaths-2012/) (2012) · Martin McDonagh
+86. [Conclave](https://gptkino.com/watch/5fvx4-conclave-2025/) (2024) · Edward Berger
+87. [Non-Stop](https://gptkino.com/watch/4fcrw-non-stop-2014/) (2014) · Jaume Collet-Serra
+88. [Game Night](https://gptkino.com/watch/s5jqt-game-night-2018/) (2018) · Jonathan Goldstein, John Francis Daley
+89. [Orphan](https://gptkino.com/watch/f5x6p-orphan-2009/) (2009) · Jaume Collet-Serra
+90. [Eastern Promises](https://gptkino.com/watch/8r4z6-eastern-promises-2007/) (2007) · David Cronenberg
+91. [Memories of Murder](https://gptkino.com/watch/q7vqx-memories-of-murder-2005/) (2003) · Bong Joon-ho
+92. [Unknown](https://gptkino.com/watch/vc7gc-unknown-2011-tt1401152/) (2011) · Jaume Collet-Serra
+93. [Changeling](https://gptkino.com/watch/v49kh-changeling-2009/) (2008) · Clint Eastwood
+94. [Misery](https://gptkino.com/watch/z8wqn-misery-1991/) (1990) · Rob Reiner
+95. [Mother!](https://gptkino.com/watch/7m9w6-mother-2017/) (2017) · Darren Aronofsky
+96. [Natural Born Killers](https://gptkino.com/watch/qxvn2-natural-born-killers-1994/) (1994) · Oliver Stone
+97. [Wake Up Dead Man](https://gptkino.com/watch/j67sv-wake-up-dead-man-2025/) (2025) · Rian Johnson
+98. [Backrooms](https://gptkino.com/watch/pff2x-backrooms-2026/) (2026) · Kane Parsons
+99. [Incendies](https://gptkino.com/watch/cv4zv-incendies-2010/) (2010) · Denis Villeneuve
+100. [Knowing](https://gptkino.com/watch/bznwk-knowing-2009/) (2009) · Alex Proyas

@@ -1,6 +1,6 @@
-# Российские фильмы
+# Россия
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Особо опасен](https://gptkino.com/ru/watch/992bs-wanted-2008/) (2008) · Timur Bekmambetov
 2. [Хардкор](https://gptkino.com/ru/watch/467hv-hardcore-henry-2015/) (2015) · Ilya Naishuller
@@ -52,3 +52,53 @@
 48. [Бумер](https://gptkino.com/ru/watch/7w9f5-bumer-2003/) (2003) · Pyotr Buslov
 49. [Серебряные коньки (фильм)](https://gptkino.com/ru/watch/rw6gx-the-silver-skates-2020/) (2020) · Michael Lockshin
 50. [Адмиралъ](https://gptkino.com/ru/watch/f82wm-the-admiral-2009/) (2008) · Andrei Kravchuk
+51. [Побег из Гулага](https://gptkino.com/ru/watch/w92f9-as-far-as-my-feet-will-carry-me-2001/) (2001) · Hardy Martins
+52. [Время первых](https://gptkino.com/ru/watch/bxb9c-first-time-2017/) (2017) · Dmitry Kiselyov
+53. [Метро](https://gptkino.com/ru/watch/tf9s9-metro-2013/) (2013) · Anton Megerdichev
+54. [Лето](https://gptkino.com/ru/watch/r7ksf-summertime-2018/) (2018) · Kirill Serebrennikov
+55. [Профиль](https://gptkino.com/ru/watch/g6nwz-profile-2018/) (2018) · Timur Bekmambetov
+56. [Немой свидетель](https://gptkino.com/ru/watch/7nb23-mute-witness-1995/) (1995) · Anthony Waller
+57. [Шрам](https://gptkino.com/ru/watch/6pwc2-the-cut-2014/) (2014) · Fatih Akin
+58. [Кукушка](https://gptkino.com/ru/watch/9nqn2-the-cuckoo-2002/) (2002) · Aleksandr Rogozhkin
+59. [Мастер и Маргарита](https://gptkino.com/ru/watch/s2rf3-the-master-and-margarita-2024/) (2024) · Michael Lockshin
+60. [О чём говорят мужчины](https://gptkino.com/ru/watch/dhjbq-what-men-talk-about-2010/) (2010) · Dmitry Dyachenko
+61. [Красная армия](https://gptkino.com/ru/watch/qtx22-red-army-2014/) (2014) · Gabe Polsky
+62. [Он — дракон](https://gptkino.com/ru/watch/8rj3w-hes-a-dragon-2015/) (2015) · Indar Dzhendubaev
+63. [Трудно быть богом](https://gptkino.com/ru/watch/2x5kk-hard-to-be-a-god-2013/) (2013) · Aleksei Yuryevich German
+64. [Вторжение](https://gptkino.com/ru/watch/pvdsz-invasion-2020/) (2020) · Fyodor Bondarchuk
+65. [Как я провёл этим летом](https://gptkino.com/ru/watch/mqmmg-how-i-ended-this-summer-2010/) (2010) · Alexei Popogrebski
+66. [Вий](https://gptkino.com/ru/watch/v6jxc-viy-2014/) (2014) · Oleg Stepchenko
+67. [Кольская сверхглубокая](https://gptkino.com/ru/watch/32qzv-kola-superdeep-2020/) (2020) · Arseny Syukhin
+68. [Аритмия](https://gptkino.com/ru/watch/htv8w-arrhythmia-2017/) (2017) · Boris Khlebnikov
+69. [Легенда № 17](https://gptkino.com/ru/watch/73km8-legenda-no-17-2013/) (2013) · Nikolai Lebedev
+70. [Холоп](https://gptkino.com/ru/watch/xnv44-serf-2019/) (2019) · Klim Shipenko
+71. [Экипаж](https://gptkino.com/ru/watch/wpdf6-flight-crew-2016/) (2016) · Nikolai Lebedev
+72. [Двадцать восемь панфиловцев](https://gptkino.com/ru/watch/b5mdq-panfilovs-28-men-2016/) (2016) · Andrey Shalopa, Kim Druzhinin
+73. [Дорогие товарищи](https://gptkino.com/ru/watch/nws2n-dear-comrades-2020/) (2020) · Andrei Konchalovsky
+74. [Калашников](https://gptkino.com/ru/watch/x5kxx-ak-47-2020/) (2020) · Konstantin Buslov
+75. [Ученик](https://gptkino.com/ru/watch/g5ctg-the-student-2016/) (2016) · Kirill Serebrennikov
+76. [Анна Каренина](https://gptkino.com/ru/watch/wk67q-anna-karenina-1997/) (1997) · Bernard Rose
+77. [Географ глобус пропил](https://gptkino.com/ru/watch/fvj7m-the-geographer-drank-his-globe-away-2013/) (2013) · Alexander Veledinski
+78. [Война](https://gptkino.com/ru/watch/4m62x-war-2002/) (2002) · Aleksei Balabanov
+79. [Собибор](https://gptkino.com/ru/watch/n665x-sobibor-2018/) (2018) · Konstantin Khabensky
+80. [Папа, сдохни](https://gptkino.com/ru/watch/k8zzj-why-dont-you-just-die-2018/) (2018) · Kirill Sokolov
+81. [Обитаемый остров](https://gptkino.com/ru/watch/wbc7s-the-inhabited-island-2008/) (2008) · Fyodor Bondarchuk
+82. [Ворошиловский стрелок](https://gptkino.com/ru/watch/c3x5m-the-voroshilov-shooter-1999/) (1999) · Stanislav Govorukhin
+83. [Движение вверх](https://gptkino.com/ru/watch/rsz9g-going-vertical-2017/) (2017) · Anton Megerdichev
+84. [Фауст (фильм, 2011)](https://gptkino.com/ru/watch/wk397-faust-2011-film-2011/) (2011) · Alexander Sokurov
+85. [Вор](https://gptkino.com/ru/watch/52bph-the-thief-1999/) (1997) · Pavel Chukhray
+86. [Чёрная Молния](https://gptkino.com/ru/watch/z797h-black-lightning-2009/) (2009) · Dmitry Kiselyov, Aleksandr Voytinskiy
+87. [Стиляги](https://gptkino.com/ru/watch/gsg6f-stilyagi-2008/) (2008) · Valery Todorovsky
+88. [Викинг](https://gptkino.com/ru/watch/n6skc-viking-2016/) (2016) · Andrei Kravchuk
+89. [В лучах солнца](https://gptkino.com/ru/watch/9jg6m-under-the-sun-2015/) (2015) · Vitaly Mansky
+90. [Белый тигр](https://gptkino.com/ru/watch/ztc4c-white-tiger-2012/) (2012) · Karen Shakhnazarov
+91. [Майор](https://gptkino.com/ru/watch/7c4k2-the-major-2013/) (2013) · Yuri Bykov
+92. [Ганзель, Гретель и Агентство Магии](https://gptkino.com/ru/watch/7g5f7-secret-magic-control-agency-2021/) (2021) · Aleksey Tsitsilin
+93. [Неадекватные люди](https://gptkino.com/ru/watch/vt3vv-inadequate-people-2010/) (2010) · Roman Karimov
+94. [Восток-Запад](https://gptkino.com/ru/watch/t22n6-east-west-1999/) (1999) · Régis Wargnier
+95. [Особенности национальной охоты](https://gptkino.com/ru/watch/2gq74-peculiarities-of-the-national-hunt-1996/) (1995) · Aleksandr Rogozhkin
+96. [Турецкий гамбит](https://gptkino.com/ru/watch/kvsd8-the-turkish-gambit-2005/) (2005) · Dzhanik Fayziev
+97. [Про уродов и людей](https://gptkino.com/ru/watch/59wvf-of-freaks-and-men-1998/) (1998) · Aleksei Balabanov
+98. [Эбигейл](https://gptkino.com/ru/watch/nwdhv-abigail-2019/) (2019) · Aleksandr Boguslavskiy
+99. [Кавказский пленник](https://gptkino.com/ru/watch/n68d4-prisoner-of-the-mountains-1998/) (1996) · Sergei Bodrov
+100. [Морфий](https://gptkino.com/ru/watch/623tw-morphine-2008/) (2008) · Aleksei Balabanov

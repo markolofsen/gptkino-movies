@@ -1,6 +1,6 @@
-# Indian films
+# India
 
-[All lists](../../README.md) · [gptkino.com](https://gptkino.com/)
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
 
 1. [3 Idiots](https://gptkino.com/watch/7cz9x-3-idiots-2013/) (2009) · Rajkumar Hirani
 2. [Real Steel](https://gptkino.com/watch/qwb7r-real-steel-2011/) (2011) · Shawn Levy
@@ -52,3 +52,53 @@
 48. [Dunki](https://gptkino.com/watch/93zkg-dunki-2024/) (2023) · Rajkumar Hirani
 49. [A Wednesday!](https://gptkino.com/watch/h426t-a-wednesday-2008/) (2008) · Neeraj Pandey
 50. [Uri: The Surgical Strike](https://gptkino.com/watch/72mbd-uri-the-surgical-strike-2019/) (2019) · Aditya Dhar
+51. [Kal Ho Naa Ho](https://gptkino.com/watch/7hbg5-kal-ho-naa-ho-2004/) (2003) · Nikhil Advani
+52. [Hera Pheri](https://gptkino.com/watch/rfngs-hera-pheri-2000/) (2000) · Priyadarshan
+53. [Sooryavanshi](https://gptkino.com/watch/w2rbq-sooryavanshi-2021/) (2021) · Rohit Shetty
+54. [Hotel Mumbai](https://gptkino.com/watch/sf9zr-hotel-mumbai-2019/) (2018) · Anthony Maras
+55. [The Kerala Story](https://gptkino.com/watch/cdcv5-the-kerala-story-2023/) (2023)
+56. [Dil Chahta Hai](https://gptkino.com/watch/bk8qx-dil-chahta-hai-2001/) (2001) · Farhan Akhtar
+57. [Salaar](https://gptkino.com/watch/wc537-salaar-2023/) (2023) · Prashanth Neel
+58. [Bhaag Milkha Bhaag](https://gptkino.com/watch/wgkxn-bhaag-milkha-bhaag-2013/) (2013) · Rakeysh Omprakash Mehra
+59. [Bhool Bhulaiyaa 3](https://gptkino.com/watch/6fwpk-bhool-bhulaiyaa-3-2024/) (2024) · Anees Bazmee
+60. [Kalki 2898 AD](https://gptkino.com/watch/dv37j-kalki-2898-ad-2024/) (2024) · Nag Ashwin
+61. [Tumbbad](https://gptkino.com/watch/qf9zf-tumbbad-2024/) (2018) · Rahi Anil Barve, Anand Gandhi
+62. [M.S.Dhoni : The Untold Story](https://gptkino.com/watch/btmvw-m-s-dhoni-the-untold-story-2016/) (2016) · Neeraj Pandey
+63. [Dhurandhar: The Revenge](https://gptkino.com/watch/x3nqj-dhurandhar-the-revenge-2026/) (2026) · Aditya Dhar
+64. [Kick](https://gptkino.com/watch/955d2-kick-2014/) (2014) · Sajid Nadiadwala
+65. [Singham Again](https://gptkino.com/watch/8nvg8-singham-again-2024/) (2024) · Rohit Shetty
+66. [Leo](https://gptkino.com/watch/tzgf5-leo-2023/) (2023) · Lokesh Kanagaraj
+67. [Chhichhore](https://gptkino.com/watch/9vqxp-chhichhore-2019/) (2019) · Nitesh Tiwari
+68. [Coolie No. 1](https://gptkino.com/watch/3wxcp-coolie-no-1-2020/) (2020) · David Dhawan
+69. [Chennai Express](https://gptkino.com/watch/9sm7f-chennai-express-2013/) (2013) · Rohit Shetty
+70. [Ghajini](https://gptkino.com/watch/wn6bq-ghajini-2008/) (2008) · A. R. Murugadoss
+71. [OMG – Oh My God!](https://gptkino.com/watch/r9z2r-omg-oh-my-god-2012/) (2012) · Umesh Shukla
+72. [Queen](https://gptkino.com/watch/jb499-queen-2014/) (2014) · Vikas Bahl
+73. [The White Tiger](https://gptkino.com/watch/jzxgg-the-white-tiger-2021/) (2021) · Ramin Bahrani
+74. [The Lunchbox](https://gptkino.com/watch/nss5w-the-lunchbox-2013/) (2013) · Ritesh Batra
+75. [Kahaani](https://gptkino.com/watch/pn8rv-kahaani-2012/) (2012) · Sujoy Ghosh
+76. [Do Patti](https://gptkino.com/watch/9gz77-do-patti-2024/) (2024)
+77. [Pushpa 2: The Rule](https://gptkino.com/watch/dt294-pushpa-2-the-rule-2024/) (2024) · Sukumar
+78. [Kaiva](https://gptkino.com/watch/vqmc8-kaiva-2023/) (2023) · Jayatheertha
+79. [Sanju](https://gptkino.com/watch/grv73-sanju-2018/) (2018) · Rajkumar Hirani
+80. [Veer-Zaara](https://gptkino.com/watch/h7wqv-veer-zaara-2005/) (2004) · Yash Chopra
+81. [Jab We Met](https://gptkino.com/watch/c5dc3-jab-we-met-2007/) (2007) · Imtiaz Ali
+82. [Sometimes Happiness Sometimes Sadness...](https://gptkino.com/watch/gwn66-sometimes-happiness-sometimes-sadness-2003/) (2001) · Karan Johar
+83. [Kuch Kuch Hota Hai](https://gptkino.com/watch/7n3mf-kuch-kuch-hota-hai-2005/) (1998) · Karan Johar
+84. [Baby](https://gptkino.com/watch/9wt82-baby-2015/) (2015) · Neeraj Pandey
+85. [Jab Tak Hai Jaan](https://gptkino.com/watch/77t45-jab-tak-hai-jaan-2012/) (2012) · Yash Chopra
+86. [Special 26](https://gptkino.com/watch/9znzt-special-26-2013/) (2013) · Neeraj Pandey
+87. [Laapataa Ladies](https://gptkino.com/watch/c7p4r-laapataa-ladies-2024/) (2023) · Kiran Rao
+88. [Don 2](https://gptkino.com/watch/drcr2-don-2-2012/) (2011) · Farhan Akhtar
+89. [Raatchasan](https://gptkino.com/watch/qbbv7-raatchasan-2017/) (2017) · Ram Kumar
+90. [Haider](https://gptkino.com/watch/p2hqk-haider-2014/) (2014) · Vishal Bhardwaj
+91. [Airlift](https://gptkino.com/watch/p2xh8-airlift-2016/) (2016) · Raja Krishna Menon
+92. [Gunday](https://gptkino.com/watch/xkdc6-gunday-2014/) (2014) · Ali Abbas Zafar
+93. [Rab Ne Bana Di Jodi](https://gptkino.com/watch/ssvj7-rab-ne-bana-di-jodi-2008/) (2008) · Aditya Chopra
+94. [Sultan](https://gptkino.com/watch/zf5ct-sultan-2016/) (2016) · Ali Abbas Zafar
+95. [Saiyaara](https://gptkino.com/watch/pp93t-saiyaara-2025/) (2025) · Mohit Suri
+96. [Laxmii](https://gptkino.com/watch/7rcj6-laxmii-2020/) (2020) · Raghava Lawrence
+97. [Yeh Jawaani Hai Deewani](https://gptkino.com/watch/w7crb-yeh-jawaani-hai-deewani-2013/) (2013)
+98. [Andaz Apna Apna](https://gptkino.com/watch/8jnd4-andaz-apna-apna-1994/) (1994) · Rajkumar Santoshi
+99. [Om Shanti Om](https://gptkino.com/watch/dgggz-om-shanti-om-2008/) (2007) · Farah Khan
+100. [Chor Nikal Ke Bhaga](https://gptkino.com/watch/rm3j2-chor-nikal-ke-bhaga-2023/) (2023)

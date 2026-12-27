@@ -1,6 +1,6 @@
-# Индийские фильмы
+# Индия
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [3 идиота](https://gptkino.com/ru/watch/7cz9x-3-idiots-2013/) (2009) · Rajkumar Hirani
 2. [Живая сталь](https://gptkino.com/ru/watch/qwb7r-real-steel-2011/) (2011) · Shawn Levy
@@ -52,3 +52,53 @@
 48. [Дунки](https://gptkino.com/ru/watch/93zkg-dunki-2024/) (2023) · Rajkumar Hirani
 49. [Среда](https://gptkino.com/ru/watch/h426t-a-wednesday-2008/) (2008) · Neeraj Pandey
 50. [Ури: Хирургический удар](https://gptkino.com/ru/watch/72mbd-uri-the-surgical-strike-2019/) (2019) · Aditya Dhar
+51. [Наступит завтра или нет](https://gptkino.com/ru/watch/7hbg5-kal-ho-naa-ho-2004/) (2003) · Nikhil Advani
+52. [Хера Фери](https://gptkino.com/ru/watch/rfngs-hera-pheri-2000/) (2000) · Priyadarshan
+53. [Сурьяванши](https://gptkino.com/ru/watch/w2rbq-sooryavanshi-2021/) (2021) · Rohit Shetty
+54. [Катарсис](https://gptkino.com/ru/watch/sf9zr-hotel-mumbai-2019/) (2018) · Anthony Maras
+55. [История Кералы](https://gptkino.com/ru/watch/cdcv5-the-kerala-story-2023/) (2023)
+56. [Дил Чахта Хай](https://gptkino.com/ru/watch/bk8qx-dil-chahta-hai-2001/) (2001) · Farhan Akhtar
+57. [Салаар](https://gptkino.com/ru/watch/wc537-salaar-2023/) (2023) · Prashanth Neel
+58. [Бхааг Милкха Бхааг](https://gptkino.com/ru/watch/wgkxn-bhaag-milkha-bhaag-2013/) (2013) · Rakeysh Omprakash Mehra
+59. [Бхааг Бхулайя 3](https://gptkino.com/ru/watch/6fwpk-bhool-bhulaiyaa-3-2024/) (2024) · Anees Bazmee
+60. [Кальки 2898 AD](https://gptkino.com/ru/watch/dv37j-kalki-2898-ad-2024/) (2024) · Nag Ashwin
+61. [Тумбад](https://gptkino.com/ru/watch/qf9zf-tumbbad-2024/) (2018) · Rahi Anil Barve, Anand Gandhi
+62. [М. С. Дхони: Неизвестная история](https://gptkino.com/ru/watch/btmvw-m-s-dhoni-the-untold-story-2016/) (2016) · Neeraj Pandey
+63. [Дхурандхар: Месть](https://gptkino.com/ru/watch/x3nqj-dhurandhar-the-revenge-2026/) (2026) · Aditya Dhar
+64. [Кик](https://gptkino.com/ru/watch/955d2-kick-2014/) (2014) · Sajid Nadiadwala
+65. [Сингам снова](https://gptkino.com/ru/watch/8nvg8-singham-again-2024/) (2024) · Rohit Shetty
+66. [Лео](https://gptkino.com/ru/watch/tzgf5-leo-2023/) (2023) · Lokesh Kanagaraj
+67. [Чхичхоре](https://gptkino.com/ru/watch/9vqxp-chhichhore-2019/) (2019) · Nitesh Tiwari
+68. [Кули № 1](https://gptkino.com/ru/watch/3wxcp-coolie-no-1-2020/) (2020) · David Dhawan
+69. [Ченнайский экспресс](https://gptkino.com/ru/watch/9sm7f-chennai-express-2013/) (2013) · Rohit Shetty
+70. [Гаджини](https://gptkino.com/ru/watch/wn6bq-ghajini-2008/) (2008) · A. R. Murugadoss
+71. [Боже мой!](https://gptkino.com/ru/watch/r9z2r-omg-oh-my-god-2012/) (2012) · Umesh Shukla
+72. [Куин](https://gptkino.com/ru/watch/jb499-queen-2014/) (2014) · Vikas Bahl
+73. [Белый тигр](https://gptkino.com/ru/watch/jzxgg-the-white-tiger-2021/) (2021) · Ramin Bahrani
+74. [Ланчбокс](https://gptkino.com/ru/watch/nss5w-the-lunchbox-2013/) (2013) · Ritesh Batra
+75. [Кахани](https://gptkino.com/ru/watch/pn8rv-kahaani-2012/) (2012) · Sujoy Ghosh
+76. [До Патти](https://gptkino.com/ru/watch/9gz77-do-patti-2024/) (2024)
+77. [Пушпа 2: Власть](https://gptkino.com/ru/watch/dt294-pushpa-2-the-rule-2024/) (2024) · Sukumar
+78. [Кайва](https://gptkino.com/ru/watch/vqmc8-kaiva-2023/) (2023) · Jayatheertha
+79. [Санджу](https://gptkino.com/ru/watch/grv73-sanju-2018/) (2018) · Rajkumar Hirani
+80. [Вир и Зара](https://gptkino.com/ru/watch/h7wqv-veer-zaara-2005/) (2004) · Yash Chopra
+81. [Когда мы встретились](https://gptkino.com/ru/watch/c5dc3-jab-we-met-2007/) (2007) · Imtiaz Ali
+82. [И в печали, и в радости](https://gptkino.com/ru/watch/gwn66-sometimes-happiness-sometimes-sadness-2003/) (2001) · Karan Johar
+83. [Всё в жизни бывает](https://gptkino.com/ru/watch/7n3mf-kuch-kuch-hota-hai-2005/) (1998) · Karan Johar
+84. [Бэби](https://gptkino.com/ru/watch/9wt82-baby-2015/) (2015) · Neeraj Pandey
+85. [Пока я жив](https://gptkino.com/ru/watch/77t45-jab-tak-hai-jaan-2012/) (2012) · Yash Chopra
+86. [Специальный 26](https://gptkino.com/ru/watch/9znzt-special-26-2013/) (2013) · Neeraj Pandey
+87. [Пропавшие женщины](https://gptkino.com/ru/watch/c7p4r-laapataa-ladies-2024/) (2023) · Kiran Rao
+88. [Дон. Главарь мафии 2](https://gptkino.com/ru/watch/drcr2-don-2-2012/) (2011) · Farhan Akhtar
+89. [Раатчасан](https://gptkino.com/ru/watch/qbbv7-raatchasan-2017/) (2017) · Ram Kumar
+90. [Хайдер](https://gptkino.com/ru/watch/p2hqk-haider-2014/) (2014) · Vishal Bhardwaj
+91. [Эвакуация](https://gptkino.com/ru/watch/p2xh8-airlift-2016/) (2016) · Raja Krishna Menon
+92. [Гандей](https://gptkino.com/ru/watch/xkdc6-gunday-2014/) (2014) · Ali Abbas Zafar
+93. [Эту пару создал Бог](https://gptkino.com/ru/watch/ssvj7-rab-ne-bana-di-jodi-2008/) (2008) · Aditya Chopra
+94. [Султан](https://gptkino.com/ru/watch/zf5ct-sultan-2016/) (2016) · Ali Abbas Zafar
+95. [Сайяара](https://gptkino.com/ru/watch/pp93t-saiyaara-2025/) (2025) · Mohit Suri
+96. [Лакшми Бомба](https://gptkino.com/ru/watch/7rcj6-laxmii-2020/) (2020) · Raghava Lawrence
+97. [Йех Джаваани Хай Деевани](https://gptkino.com/ru/watch/w7crb-yeh-jawaani-hai-deewani-2013/) (2013) · Айян Мукерджи
+98. [Хочу жениться на дочери миллионера](https://gptkino.com/ru/watch/8jnd4-andaz-apna-apna-1994/) (1994) · Rajkumar Santoshi
+99. [Когда одной жизни мало](https://gptkino.com/ru/watch/dgggz-om-shanti-om-2008/) (2007) · Farah Khan
+100. [Чор Никал Ке Бхага](https://gptkino.com/ru/watch/rm3j2-chor-nikal-ke-bhaga-2023/) (2023)

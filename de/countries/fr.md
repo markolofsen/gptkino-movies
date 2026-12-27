@@ -1,6 +1,6 @@
-# Französische Filme
+# Frankreich
 
-[Alle Listen](../../README.md) · [gptkino.com](https://gptkino.com/de/)
+[Inhalt](../README.md) · [gptkino.com](https://gptkino.com/de/)
 
 1. [Léon – Der Profi](https://gptkino.com/de/watch/4fpgn-leon-the-professional-1994/) (1994) · Luc Besson
 2. [Ziemlich beste Freunde](https://gptkino.com/de/watch/zcjmt-the-intouchables-2012/) (2011) · Éric Toledano, Olivier Nakache
@@ -52,3 +52,53 @@
 48. [True Romance](https://gptkino.com/de/watch/shdvx-true-romance-1994/) (1993) · Tony Scott
 49. [Die Frau, die singt](https://gptkino.com/de/watch/cv4zv-incendies-2010/) (2010) · Denis Villeneuve
 50. [Ich, Tonya](https://gptkino.com/de/watch/3kh25-i-tonya-2018/) (2017) · Craig Gillespie
+51. [Silent Hill](https://gptkino.com/de/watch/nzfs3-silent-hill-2006/) (2006) · Christophe Gans
+52. [Mr. Nobody](https://gptkino.com/de/watch/tvsmk-mr-nobody-2010/) (2009) · Jaco Van Dormael
+53. [Die Abenteuer von Tim und Struppi – Das Geheimnis der Einhorn](https://gptkino.com/de/watch/9pftf-the-adventures-of-tintin-2011/) (2011) · Steven Spielberg
+54. [Munich](https://gptkino.com/de/watch/p6hs4-munich-2005/) (2005) · Steven Spielberg
+55. [The Artist](https://gptkino.com/de/watch/j8vm3-the-artist-2020/) (2011) · Michel Hazanavicius
+56. [The Father](https://gptkino.com/de/watch/6zmtm-the-father-2021/) (2020) · Florian Zeller
+57. [Basic Instinct](https://gptkino.com/de/watch/h6xzn-basic-instinct-1992/) (1992) · Paul Verhoeven
+58. [Enemy](https://gptkino.com/de/watch/dms82-enemy-2014/) (2013) · Denis Villeneuve
+59. [Anatomie eines Falls](https://gptkino.com/de/watch/j4scr-anatomy-of-a-fall-2024/) (2023) · Justine Triet
+60. [Coda](https://gptkino.com/de/watch/k3s2b-coda-2021/) (2021) · Siân Héder
+61. [Hass](https://gptkino.com/de/watch/x49nr-la-haine-1995/) (1995) · Mathieu Kassovitz
+62. [Lemony Snicket – Rätselhafte Ereignisse](https://gptkino.com/de/watch/8bbv6-lemony-snickets-a-series-of-unfortunate-events-2005/) (2004) · Brad Silberling
+63. [Falling Down – Ein ganz normaler Tag](https://gptkino.com/de/watch/2sv8z-falling-down-1993/) (1993) · Joel Schumacher
+64. [Dame, König, As, Spion](https://gptkino.com/de/watch/xn8h5-tinker-tailor-soldier-spy-2012/) (2011) · Tomas Alfredson
+65. [Legend](https://gptkino.com/de/watch/zrhh3-legend-2016/) (2015) · Brian Helgeland
+66. [Transporter – The Mission](https://gptkino.com/de/watch/9gkd7-transporter-2-2005/) (2005) · Louis Leterrier
+67. [Resident Evil: Apocalypse](https://gptkino.com/de/watch/7gtrc-resident-evil-apocalypse-2004/) (2004) · Alexander Witt
+68. [Stargate](https://gptkino.com/de/watch/xj433-stargate-1995/) (1994) · Roland Emmerich
+69. [Triangle of Sadness](https://gptkino.com/de/watch/2cggg-triangle-of-sadness-2022/) (2022) · Ruben Östlund
+70. [Assassin’s Creed](https://gptkino.com/de/watch/qkmjw-assassins-creed-2016/) (2016) · Justin Kurzel
+71. [Resident Evil: Extinction](https://gptkino.com/de/watch/q8k2p-resident-evil-extinction-2007/) (2007) · Russell Mulcahy
+72. [96 Hours – Taken 3](https://gptkino.com/de/watch/vm6cj-taken-3-2015/) (2015) · Olivier Megaton
+73. [Die neun Pforten](https://gptkino.com/de/watch/c85dv-the-ninth-gate-2000/) (1999) · Roman Polanski
+74. [Valerian – Die Stadt der tausend Planeten](https://gptkino.com/de/watch/3mt2w-valerian-and-the-city-of-a-thousand-planets-2017/) (2017) · Luc Besson
+75. [Ronin](https://gptkino.com/de/watch/pbbp8-ronin-1999/) (1998) · John Frankenheimer
+76. [Melancholia](https://gptkino.com/de/watch/64nsc-melancholia-2011/) (2011) · Lars von Trier
+77. [The Expendables 3](https://gptkino.com/de/watch/jg6wk-the-expendables-3-2014/) (2014) · Patrick Hughes
+78. [Resident Evil](https://gptkino.com/de/watch/94rcf-resident-evil-2026/) (2026) · Zach Cregger
+79. [Rush Hour 3](https://gptkino.com/de/watch/dsfhn-rush-hour-3-2007/) (2007) · Brett Ratner
+80. [About a Boy oder: Der Tag der toten Ente](https://gptkino.com/de/watch/7nczr-about-a-boy-2002/) (2002) · Paul Weitz, Chris Weitz
+81. [Thelma & Louise](https://gptkino.com/de/watch/kpt6s-thelma-louise-1991/) (1991) · Ridley Scott
+82. [The Hills Have Eyes – Hügel der blutigen Augen](https://gptkino.com/de/watch/sc6gw-the-hills-have-eyes-2006/) (2006) · Alexandre Aja
+83. [Der Mann in der eisernen Maske](https://gptkino.com/de/watch/8zszv-the-man-in-the-iron-mask-1998/) (1998) · Randall Wallace
+84. [In the Mood for Love](https://gptkino.com/de/watch/2k225-in-the-mood-for-love-2001/) (2000) · Wong Kar-wai
+85. [Resident Evil: Afterlife](https://gptkino.com/de/watch/5cc9v-resident-evil-afterlife-2010/) (2010) · Paul W. S. Anderson
+86. [Hitman – Jeder stirbt alleine](https://gptkino.com/de/watch/xxwc5-hitman-2007/) (2007) · Xavier Gens
+87. [Johnny English – Der Spion, der es versiebte](https://gptkino.com/de/watch/jffrz-johnny-english-2003/) (2003) · Peter Howitt
+88. [Transporter 3](https://gptkino.com/de/watch/ng2nv-transporter-3-2009/) (2008) · Olivier Megaton
+89. [Alexander](https://gptkino.com/de/watch/7sr5w-alexander-2005/) (2004) · Oliver Stone
+90. [Vielleicht, vielleicht auch nicht](https://gptkino.com/de/watch/mgkrf-definitely-maybe-2008/) (2008) · Adam Brooks
+91. [Der Ghostwriter](https://gptkino.com/de/watch/pwgvc-the-ghost-writer-2010/) (2010) · Roman Polanski
+92. [The Purge: Anarchy](https://gptkino.com/de/watch/98mhj-the-purge-anarchy-2014/) (2014) · James DeMonaco
+93. [Snowden](https://gptkino.com/de/watch/5c8vb-snowden-2016/) (2016) · Oliver Stone
+94. [Blau ist eine warme Farbe](https://gptkino.com/de/watch/rvb28-blue-is-the-warmest-colour-2013/) (2013) · Abdellatif Kechiche
+95. [Lost Highway](https://gptkino.com/de/watch/tvwxn-lost-highway-1997/) (1997) · David Lynch
+96. [Inside Llewyn Davis](https://gptkino.com/de/watch/vrvst-inside-llewyn-davis-2014/) (2013) · Ethan Coen, Joel Coen
+97. [Ainda estou aqui](https://gptkino.com/de/watch/b3nn7-im-still-here-2025/) (2024) · Walter Salles
+98. [Sieben Jahre in Tibet](https://gptkino.com/de/watch/k7d4z-seven-years-in-tibet-1997/) (1997) · Jean-Jacques Annaud
+99. [Dogville](https://gptkino.com/de/watch/dth8q-dogville-2003/) (2003) · Lars von Trier
+100. [Guillermo del Toros Pinocchio](https://gptkino.com/de/watch/s4hr5-guillermo-del-toros-pinocchio-2022/) (2022) · Mark Gustafson, Guillermo del Toro

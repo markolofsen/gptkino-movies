@@ -1,6 +1,6 @@
-# Французские фильмы
+# Франция
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Леон](https://gptkino.com/ru/watch/4fpgn-leon-the-professional-1994/) (1994) · Luc Besson
 2. [1+1](https://gptkino.com/ru/watch/zcjmt-the-intouchables-2012/) (2011) · Éric Toledano, Olivier Nakache
@@ -52,3 +52,53 @@
 48. [Настоящая любовь](https://gptkino.com/ru/watch/shdvx-true-romance-1994/) (1993) · Tony Scott
 49. [Пожары](https://gptkino.com/ru/watch/cv4zv-incendies-2010/) (2010) · Denis Villeneuve
 50. [Тоня против всех](https://gptkino.com/ru/watch/3kh25-i-tonya-2018/) (2017) · Craig Gillespie
+51. [Сайлент Хилл](https://gptkino.com/ru/watch/nzfs3-silent-hill-2006/) (2006) · Christophe Gans
+52. [Господин Никто](https://gptkino.com/ru/watch/tvsmk-mr-nobody-2010/) (2009) · Jaco Van Dormael
+53. [Приключения Тинтина: Тайна «Единорога»](https://gptkino.com/ru/watch/9pftf-the-adventures-of-tintin-2011/) (2011) · Steven Spielberg
+54. [Мюнхен](https://gptkino.com/ru/watch/p6hs4-munich-2005/) (2005) · Steven Spielberg
+55. [Артист](https://gptkino.com/ru/watch/j8vm3-the-artist-2020/) (2011) · Michel Hazanavicius
+56. [Отец](https://gptkino.com/ru/watch/6zmtm-the-father-2021/) (2020) · Florian Zeller
+57. [Основной инстинкт](https://gptkino.com/ru/watch/h6xzn-basic-instinct-1992/) (1992) · Paul Verhoeven
+58. [Враг](https://gptkino.com/ru/watch/dms82-enemy-2014/) (2013) · Denis Villeneuve
+59. [Анатомия падения](https://gptkino.com/ru/watch/j4scr-anatomy-of-a-fall-2024/) (2023) · Justine Triet
+60. [CODA: Ребёнок глухих родителей](https://gptkino.com/ru/watch/k3s2b-coda-2021/) (2021) · Siân Héder
+61. [Ненависть](https://gptkino.com/ru/watch/x49nr-la-haine-1995/) (1995) · Mathieu Kassovitz
+62. [Лемони Сникет: 33 несчастья](https://gptkino.com/ru/watch/8bbv6-lemony-snickets-a-series-of-unfortunate-events-2005/) (2004) · Brad Silberling
+63. [С меня хватит!](https://gptkino.com/ru/watch/2sv8z-falling-down-1993/) (1993) · Joel Schumacher
+64. [Шпион, выйди вон!](https://gptkino.com/ru/watch/xn8h5-tinker-tailor-soldier-spy-2012/) (2011) · Tomas Alfredson
+65. [Легенда](https://gptkino.com/ru/watch/zrhh3-legend-2016/) (2015) · Brian Helgeland
+66. [Перевозчик 2](https://gptkino.com/ru/watch/9gkd7-transporter-2-2005/) (2005) · Louis Leterrier
+67. [Обитель зла 2: Апокалипсис](https://gptkino.com/ru/watch/7gtrc-resident-evil-apocalypse-2004/) (2004) · Alexander Witt
+68. [Звёздные врата](https://gptkino.com/ru/watch/xj433-stargate-1995/) (1994) · Roland Emmerich
+69. [Треугольник печали](https://gptkino.com/ru/watch/2cggg-triangle-of-sadness-2022/) (2022) · Ruben Östlund
+70. [Кредо убийцы](https://gptkino.com/ru/watch/qkmjw-assassins-creed-2016/) (2016) · Justin Kurzel
+71. [Обитель зла 3](https://gptkino.com/ru/watch/q8k2p-resident-evil-extinction-2007/) (2007) · Russell Mulcahy
+72. [Заложница 3](https://gptkino.com/ru/watch/vm6cj-taken-3-2015/) (2015) · Olivier Megaton
+73. [Девятые врата](https://gptkino.com/ru/watch/c85dv-the-ninth-gate-2000/) (1999) · Roman Polanski
+74. [Валериан и город тысячи планет](https://gptkino.com/ru/watch/3mt2w-valerian-and-the-city-of-a-thousand-planets-2017/) (2017) · Luc Besson
+75. [Ронин](https://gptkino.com/ru/watch/pbbp8-ronin-1999/) (1998) · John Frankenheimer
+76. [Меланхолия](https://gptkino.com/ru/watch/64nsc-melancholia-2011/) (2011) · Lars von Trier
+77. [Неудержимые 3](https://gptkino.com/ru/watch/jg6wk-the-expendables-3-2014/) (2014) · Patrick Hughes
+78. [Обитель зла](https://gptkino.com/ru/watch/94rcf-resident-evil-2026/) (2026) · Zach Cregger
+79. [Час пик 3](https://gptkino.com/ru/watch/dsfhn-rush-hour-3-2007/) (2007) · Brett Ratner
+80. [Мой мальчик](https://gptkino.com/ru/watch/7nczr-about-a-boy-2002/) (2002) · Paul Weitz, Chris Weitz
+81. [Тельма и Луиза](https://gptkino.com/ru/watch/kpt6s-thelma-louise-1991/) (1991) · Ridley Scott
+82. [У холмов есть глаза](https://gptkino.com/ru/watch/sc6gw-the-hills-have-eyes-2006/) (2006) · Alexandre Aja
+83. [Человек в железной маске](https://gptkino.com/ru/watch/8zszv-the-man-in-the-iron-mask-1998/) (1998) · Randall Wallace
+84. [Любовное настроение](https://gptkino.com/ru/watch/2k225-in-the-mood-for-love-2001/) (2000) · Wong Kar-wai
+85. [Обитель зла 4: Жизнь после смерти](https://gptkino.com/ru/watch/5cc9v-resident-evil-afterlife-2010/) (2010) · Paul W. S. Anderson
+86. [Хитмэн](https://gptkino.com/ru/watch/xxwc5-hitman-2007/) (2007) · Xavier Gens
+87. [Агент Джонни Инглиш](https://gptkino.com/ru/watch/jffrz-johnny-english-2003/) (2003) · Peter Howitt
+88. [Перевозчик 3](https://gptkino.com/ru/watch/ng2nv-transporter-3-2009/) (2008) · Olivier Megaton
+89. [Александр](https://gptkino.com/ru/watch/7sr5w-alexander-2005/) (2004) · Oliver Stone
+90. [Да, нет, наверное](https://gptkino.com/ru/watch/mgkrf-definitely-maybe-2008/) (2008) · Adam Brooks
+91. [Призрак](https://gptkino.com/ru/watch/pwgvc-the-ghost-writer-2010/) (2010) · Roman Polanski
+92. [Судная ночь 2](https://gptkino.com/ru/watch/98mhj-the-purge-anarchy-2014/) (2014) · James DeMonaco
+93. [Сноуден](https://gptkino.com/ru/watch/5c8vb-snowden-2016/) (2016) · Oliver Stone
+94. [Жизнь Адель](https://gptkino.com/ru/watch/rvb28-blue-is-the-warmest-colour-2013/) (2013) · Abdellatif Kechiche
+95. [Шоссе в никуда](https://gptkino.com/ru/watch/tvwxn-lost-highway-1997/) (1997) · David Lynch
+96. [Внутри Ллевин Дэвис](https://gptkino.com/ru/watch/vrvst-inside-llewyn-davis-2014/) (2013) · Ethan Coen, Joel Coen
+97. [Я всё ещё здесь (фильм, 2024)](https://gptkino.com/ru/watch/b3nn7-im-still-here-2025/) (2024) · Walter Salles
+98. [Семь лет в Тибете](https://gptkino.com/ru/watch/k7d4z-seven-years-in-tibet-1997/) (1997) · Jean-Jacques Annaud
+99. [Догвилль](https://gptkino.com/ru/watch/dth8q-dogville-2003/) (2003) · Lars von Trier
+100. [Пиноккио](https://gptkino.com/ru/watch/s4hr5-guillermo-del-toros-pinocchio-2022/) (2022) · Mark Gustafson, Guillermo del Toro

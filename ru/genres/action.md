@@ -1,6 +1,6 @@
-# Боевики
+# Боевик
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Тёмный рыцарь](https://gptkino.com/ru/watch/ktb9k-the-dark-knight-2022/) (2008) · Christopher Nolan
 2. [Начало](https://gptkino.com/ru/watch/ckqf3-inception-2010/) (2010) · Christopher Nolan
@@ -52,3 +52,53 @@
 48. [Бэтмен](https://gptkino.com/ru/watch/n5k8k-the-batman-2022/) (2022) · Matt Reeves
 49. [Логан](https://gptkino.com/ru/watch/td73s-logan-2017/) (2017) · James Mangold
 50. [Звёздные войны. Эпизод I: Скрытая угроза](https://gptkino.com/ru/watch/qvfzh-star-wars-episode-i-the-phantom-menace-2001/) (1999) · George Lucas
+51. [Хоббит: Нежданное путешествие](https://gptkino.com/ru/watch/kd6xb-the-hobbit-an-unexpected-journey-2012/) (2012) · Peter Jackson
+52. [Звёздные войны. Эпизод III: Месть ситхов](https://gptkino.com/ru/watch/87bsm-star-wars-episode-iii-revenge-of-the-sith-2025/) (2005) · George Lucas
+53. [Чёрная пантера](https://gptkino.com/ru/watch/cgzjv-black-panther-2018/) (2018) · Ryan Coogler
+54. [Тор: Рагнарёк](https://gptkino.com/ru/watch/v5q3h-thor-ragnarok-2017/) (2017) · Taika Waititi
+55. [Суперсемейка](https://gptkino.com/ru/watch/rk246-the-incredibles-2004/) (2004) · Brad Bird
+56. [300 спартанцев](https://gptkino.com/ru/watch/36rvw-300-2006/) (2006) · Zack Snyder
+57. [Топ Ган: Мэверик](https://gptkino.com/ru/watch/xr2rk-top-gun-maverick-2022/) (2022) · Joseph Kosinski
+58. [Как приручить дракона](https://gptkino.com/ru/watch/wk7zq-how-to-train-your-dragon-2010/) (2010) · Dean DeBlois, Chris Sanders
+59. [Доктор Стрэндж](https://gptkino.com/ru/watch/zvd94-doctor-strange-2016/) (2016) · Scott Derrickson
+60. [Бегущий по лезвию](https://gptkino.com/ru/watch/wkxb9-blade-runner-1982/) (1982) · Ridley Scott
+61. [Я — легенда](https://gptkino.com/ru/watch/s2ztc-i-am-legend-2008/) (2007) · Francis Lawrence
+62. [Убить Билла. Фильм 2](https://gptkino.com/ru/watch/t984c-kill-bill-volume-2-2004/) (2004) · Quentin Tarantino
+63. [Человек из стали](https://gptkino.com/ru/watch/wndjr-man-of-steel-2013/) (2013) · Zack Snyder
+64. [Чужие](https://gptkino.com/ru/watch/8d5k8-aliens-1986/) (1986) · James Cameron
+65. [Человек-паук: Возвращение домой](https://gptkino.com/ru/watch/h48tz-spider-man-homecoming-2017/) (2017) · Jon Watts
+66. [Джон Уик](https://gptkino.com/ru/watch/2znkv-john-wick-2015/) (2014) · Chad Stahelski, David Leitch
+67. [Пираты Карибского моря: Сундук мертвеца](https://gptkino.com/ru/watch/m9z8v-pirates-of-the-caribbean-dead-mans-chest-2006/) (2006) · Gore Verbinski
+68. [Звёздные войны. Эпизод II: Атака клонов](https://gptkino.com/ru/watch/fpftg-star-wars-episode-ii-attack-of-the-clones-2002/) (2002) · George Lucas
+69. [Дюна: Часть вторая](https://gptkino.com/ru/watch/bwnj8-dune-part-two-2024/) (2024) · Denis Villeneuve
+70. [Человек-паук: Через вселенные](https://gptkino.com/ru/watch/fd4r6-spider-man-into-the-spider-verse-2019/) (2018) · Bob Persichetti, Rodney Rothman
+71. [Схватка](https://gptkino.com/ru/watch/ktnn9-heat-1996/) (1995) · Michael Mann
+72. [Город грехов](https://gptkino.com/ru/watch/bthmg-sin-city-2005/) (2005) · Frank Miller, Robert Rodriguez
+73. [Человек-паук 2](https://gptkino.com/ru/watch/3pkbb-spider-man-2-2004/) (2004) · Sam Raimi
+74. [Люди Икс: Дни минувшего будущего](https://gptkino.com/ru/watch/z26ts-x-men-days-of-future-past-2014/) (2014) · Bryan Singer
+75. [Фарго](https://gptkino.com/ru/watch/4wdjq-fargo-1996/) (1996) · Ethan Coen, Joel Coen
+76. [Человек-муравей](https://gptkino.com/ru/watch/5dhp2-ant-man-2015/) (2015) · Peyton Reed
+77. [Тор 2: Царство тьмы](https://gptkino.com/ru/watch/fs555-thor-the-dark-world-2013/) (2013) · Alan Taylor
+78. [Голодные игры: И вспыхнет пламя](https://gptkino.com/ru/watch/ptfcw-the-hunger-games-catching-fire-2013/) (2013) · Francis Lawrence
+79. [Война миров Z](https://gptkino.com/ru/watch/rgpq8-world-war-z-2013/) (2013) · Marc Forster
+80. [Новый Человек-паук](https://gptkino.com/ru/watch/kzk82-the-amazing-spider-man-2012/) (2012) · Marc Webb
+81. [Kingsman: Секретная служба](https://gptkino.com/ru/watch/7ff2g-kingsman-the-secret-service-2015/) (2014) · Matthew Vaughn
+82. [007: Координаты «Скайфолл»](https://gptkino.com/ru/watch/rf5kp-skyfall-2012/) (2012) · Sam Mendes
+83. [Бегущий по лезвию 2049](https://gptkino.com/ru/watch/962fb-blade-runner-2049-2017/) (2017) · Denis Villeneuve
+84. [Люди Икс: Первый класс](https://gptkino.com/ru/watch/xjr8j-x-men-first-class-2011/) (2011) · Matthew Vaughn
+85. [Изгой-один. Звёздные войны: Истории](https://gptkino.com/ru/watch/77sjz-rogue-one-a-star-wars-story-2016/) (2016) · Gareth Edwards
+86. [Отряд самоубийц](https://gptkino.com/ru/watch/6s3np-suicide-squad-2016/) (2016) · David Ayer
+87. [Хоббит: Пустошь Смауга](https://gptkino.com/ru/watch/zcwqv-the-hobbit-the-desolation-of-smaug-2013/) (2013) · Peter Jackson
+88. [Казино «Рояль»](https://gptkino.com/ru/watch/sgkxt-casino-royale-2006/) (2006) · Martin Campbell
+89. [Район № 9](https://gptkino.com/ru/watch/wtjkh-district-9-2009/) (2009) · Neill Blomkamp
+90. [Пираты Карибского моря: На краю света](https://gptkino.com/ru/watch/sj753-pirates-of-the-caribbean-at-worlds-end-2007/) (2007) · Gore Verbinski
+91. [Чудо-женщина](https://gptkino.com/ru/watch/fgdwp-wonder-woman-2017/) (2017) · Patty Jenkins
+92. [Мир юрского периода](https://gptkino.com/ru/watch/h3w79-jurassic-world-2015/) (2015) · Colin Trevorrow
+93. [Олдбой](https://gptkino.com/ru/watch/9w9jr-oldboy-2005/) (2003) · Park Chan-wook
+94. [Омерзительная восьмёрка](https://gptkino.com/ru/watch/rx5c6-the-hateful-eight-2016/) (2015) · Quentin Tarantino
+95. [Звёздные войны: Последние джедаи](https://gptkino.com/ru/watch/2bvsh-star-wars-episode-viii-the-last-jedi-2018/) (2017) · Rian Johnson
+96. [Трансформеры](https://gptkino.com/ru/watch/ndck2-transformers-2007/) (2007) · Michael Bay
+97. [Человек-паук 3: Враг в отражении](https://gptkino.com/ru/watch/7rd6w-spider-man-3-2007/) (2007) · Sam Raimi
+98. [Довод](https://gptkino.com/ru/watch/27dwm-tenet-2020/) (2020) · Christopher Nolan
+99. [Люди Икс](https://gptkino.com/ru/watch/k6zcw-x-men-2009/) (2000) · Bryan Singer
+100. [Шерлок Холмс](https://gptkino.com/ru/watch/nhc8w-sherlock-holmes-2009/) (2009) · Guy Ritchie

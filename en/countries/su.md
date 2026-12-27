@@ -1,6 +1,6 @@
-# Soviet films
+# Soviet Union
 
-[All lists](../../README.md) · [gptkino.com](https://gptkino.com/)
+[Contents](../README.md) · [gptkino.com](https://gptkino.com/)
 
 1. [Come and See](https://gptkino.com/watch/jm728-come-and-see-1997/) (1985) · Elem Klimov
 2. [Nostalghia](https://gptkino.com/watch/wjsrn-nostalghia-1987/) (1983) · Andrei Tarkovsky
@@ -52,3 +52,53 @@
 48. [Family Relations](https://gptkino.com/watch/dh6sc-family-relations-1981/) (1981) · Nikita Mikhalkov
 49. [A Visitor to a Museum](https://gptkino.com/watch/f896j-a-visitor-to-a-museum-1989/) (1989) · Konstantin Lopushansky
 50. [Deja Vu](https://gptkino.com/watch/r73c6-deja-vu-1989/) (1989) · Juliusz Machulski
+51. [Mary Poppins, Goodbye](https://gptkino.com/watch/nn3fq-mary-poppins-goodbye-1984/) (1984) · Leonid Kvinikhidze
+52. [The Adventures of Lolo the Penguin](https://gptkino.com/watch/hs6pw-the-adventures-of-lolo-the-penguin-1986/) (1986) · Kenjirō Yoshida, Gennady Sokolsky
+53. [The Asthenic Syndrome](https://gptkino.com/watch/jvq82-the-asthenic-syndrome-1989/) (1989) · Kira Muratova
+54. [Per Aspera Ad Astra](https://gptkino.com/watch/b2cw4-per-aspera-ad-astra-1981/) (1981) · Richard Viktorov
+55. [Ajooba](https://gptkino.com/watch/hbf3d-ajooba-1991/) (1991) · Gennady Vasilyev, Shashi Kapoor
+56. [Flights in Dreams and Reality](https://gptkino.com/watch/369f8-flights-in-dreams-and-reality-1982/) (1982) · Roman Balayan
+57. [The Academy of Mr Klyaksa](https://gptkino.com/watch/g37pd-the-academy-of-mr-klyaksa-1983/) (1983) · Krzysztof Gradowski
+58. [Teheran 43](https://gptkino.com/watch/2mz7j-teheran-43-1981/) (1981) · Vladimir Naumov, Aleksandr Alov
+59. [A Limousine the Colour of Midsummer's Eve](https://gptkino.com/watch/jsmtv-a-limousine-the-colour-of-midsummers-eve-1981/) (1981) · Jānis Streičs
+60. [Borrowing Matchsticks](https://gptkino.com/watch/j2fjz-borrowing-matchsticks-1980/) (1980) · Risto Orko, Leonid Gaidai
+61. [Hard to Be a God](https://gptkino.com/watch/dtz45-hard-to-be-a-god-1989/) (1989) · Peter Fleischmann
+62. [Passport](https://gptkino.com/watch/5xrnb-passport-1990/) (1990) · Georgiy Daneliya
+63. [Cheburashka Goes to School](https://gptkino.com/watch/4vtrz-cheburashka-goes-to-school-1983/) (1983) · Roman Kachanov
+64. [Mister Designer](https://gptkino.com/watch/7bn4v-mister-designer-1988/) (1988) · Oleg Teptsov
+65. [Say a Word for the Poor Hussar](https://gptkino.com/watch/f6b93-say-a-word-for-the-poor-hussar-1981/) (1981) · Eldar Ryazanov
+66. [The Story of Voyages](https://gptkino.com/watch/kwn2s-the-story-of-voyages-1983/) (1983) · Alexander Mitta
+67. [Pesvebi](https://gptkino.com/watch/qhhtk-pesvebi-1987/) (1987) · Karaman Mgeladze
+68. [Carnival](https://gptkino.com/watch/jqdfr-carnival-1981/) (1981) · Tatyana Lioznova
+69. [Young Catherine](https://gptkino.com/watch/g5st6-young-catherine-1991/) (1991) · Michael Anderson
+70. [In Search of Captain Grant](https://gptkino.com/watch/t34z6-in-search-of-captain-grant-1986/) (1986) · Stanislav Govorukhin
+71. [Days of Eclipse](https://gptkino.com/watch/bb89q-days-of-eclipse-1988/) (1988) · Alexander Sokurov
+72. [Pirates of the 20th Century](https://gptkino.com/watch/xs5mf-pirates-of-the-20th-century-1980/) (1980) · Boris Durov
+73. [Investigation Held by Kolobki](https://gptkino.com/watch/5wjd2-investigation-held-by-kolobki-1986/) (1986) · Igor Kovalyov, Alexander Tatarsky
+74. [We Are from Jazz](https://gptkino.com/watch/8k9gm-we-are-from-jazz-1983/) (1983) · Karen Shakhnazarov
+75. [Promised Heaven](https://gptkino.com/watch/x8kmp-promised-heaven-1991/) (1991) · Eldar Ryazanov
+76. [The Assassin of the Tsar](https://gptkino.com/watch/5v7vc-the-assassin-of-the-tsar-1991/) (1991) · Karen Shakhnazarov
+77. [Tomorrow Was the War](https://gptkino.com/watch/h2g9b-tomorrow-was-the-war-1987/) (1987) · Yuri Kara
+78. [The Adventures of Funtik the Piglet](https://gptkino.com/watch/7jm65-the-adventures-of-funtik-the-piglet-1986/) (1986) · Anatoliy Solin
+79. [Freeze Die Come to Life](https://gptkino.com/watch/8hrkt-freeze-die-come-to-life-1990/) (1990) · Vitali Kanevsky
+80. [There Will Come Soft Rains](https://gptkino.com/watch/qwdz4-there-will-come-soft-rains-1984/) (1984) · Nazim Tulyahodzhayev
+81. [Forgotten Melody for a Flute](https://gptkino.com/watch/76hp9-forgotten-melody-for-a-flute-1987/) (1987) · Eldar Ryazanov
+82. [Muzhiki!..](https://gptkino.com/watch/n5r7z-muzhiki-1981/) (1981) · Iskra Babich
+83. [The Tale of Tsar Saltan](https://gptkino.com/watch/v5ktq-the-tale-of-tsar-saltan-1984/) (1984) · Lev Milchin, Ivan Ivanov-Vano
+84. [Favorites of the Moon](https://gptkino.com/watch/633hg-favorites-of-the-moon-1984/) (1984) · Otar Iosseliani
+85. [Love by Request](https://gptkino.com/watch/6bqrf-love-by-request-1982/) (1982) · Sergey Mikaelyan
+86. [Cloud-Paradise](https://gptkino.com/watch/n96cm-cloud-paradise-1990/) (1990) · Nikolay Dostal
+87. [Tears Were Falling](https://gptkino.com/watch/dds28-tears-were-falling-1983/) (1983) · Georgiy Daneliya
+88. [Genius](https://gptkino.com/watch/8vkv2-genius-1991/) (1991) · Viktor Sergeev
+89. [Winter Evening in Gagra](https://gptkino.com/watch/v9smf-winter-evening-in-gagra-1985/) (1985) · Karen Shakhnazarov
+90. [Curse of Snakes Valley](https://gptkino.com/watch/zrm7k-curse-of-snakes-valley-1987/) (1987) · Marek Piestrak
+91. [Dear Yelena Sergeevna](https://gptkino.com/watch/d77rx-dear-yelena-sergeevna-1988/) (1988) · Eldar Ryazanov
+92. [Return of Brownie](https://gptkino.com/watch/nfn6g-return-of-brownie-1987/) (1987) · Aida Zyablikova
+93. [Alice in Wonderland](https://gptkino.com/watch/5vq3j-alice-in-wonderland-1981/) (1981) · Yefrem Pruzhanskyi
+94. [Farewell](https://gptkino.com/watch/5d2tk-farewell-1983/) (1983) · Elem Klimov, Larisa Shepitko
+95. [Black Rose Is an Emblem of Sorrow, Red Rose Is an Emblem of Love](https://gptkino.com/watch/xmt3d-black-rose-is-an-emblem-of-sorrow-red-rose-is-an-emblem-of-love-1990/) (1990) · Sergei Solovyov
+96. [Mirror for a Hero](https://gptkino.com/watch/6thbw-mirror-for-a-hero-1987/) (1987) · Vladimir Khotinenko
+97. [The Lonely Voice of Man](https://gptkino.com/watch/b4prq-the-lonely-voice-of-man-1987/) (1987) · Alexander Sokurov
+98. [The sea breeze, the sea storm...](https://gptkino.com/watch/hb8mq-the-sea-breeze-the-sea-storm-1984/) (1984) · Robert Sahakyants
+99. [Dangerous for Your Life!](https://gptkino.com/watch/8vxfq-dangerous-for-your-life-1985/) (1985) · Leonid Gaidai
+100. [White Dew](https://gptkino.com/watch/gd6bj-white-dew-1984/) (1984) · Igor Dobrolyubov

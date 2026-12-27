@@ -1,6 +1,6 @@
-# Japanische Filme
+# Japan
 
-[Alle Listen](../../README.md) · [gptkino.com](https://gptkino.com/de/)
+[Inhalt](../README.md) · [gptkino.com](https://gptkino.com/de/)
 
 1. [Chihiros Reise ins Zauberland](https://gptkino.com/de/watch/tqkzc-spirited-away-2024/) (2001) · Hayao Miyazaki
 2. [Ratatouille](https://gptkino.com/de/watch/gdz3g-ratatouille-2007/) (2007) · Jan Pinkava, Brad Bird
@@ -52,3 +52,53 @@
 48. [Perfect Blue](https://gptkino.com/de/watch/6bhj6-perfect-blue-2000/) (1997) · Satoshi Kon
 49. [Arrietty – Die wundersame Welt der Borger](https://gptkino.com/de/watch/txrk5-arrietty-2010/) (2010) · Hiromasa Yonebayashi
 50. [Porco Rosso](https://gptkino.com/de/watch/97m9f-porco-rosso-1994/) (1992) · Hayao Miyazaki
+51. [Paprika](https://gptkino.com/de/watch/9zwks-paprika-2006/) (2006) · Satoshi Kon
+52. [Perfect Days](https://gptkino.com/de/watch/xbz9p-perfect-days-2023/) (2023) · Wim Wenders
+53. [Wie der Wind sich hebt](https://gptkino.com/de/watch/hfz7n-the-wind-rises-2014/) (2013) · Hayao Miyazaki
+54. [Dead Man](https://gptkino.com/de/watch/3rbv3-dead-man-1996/) (1995) · Jim Jarmusch
+55. [Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train](https://gptkino.com/de/watch/xp2mx-demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train-2023/) (2020) · Haruo Sotozaki
+56. [Ghost Dog – Der Weg des Samurai](https://gptkino.com/de/watch/w7dpn-ghost-dog-the-way-of-the-samurai-2000/) (1999) · Jim Jarmusch
+57. [Audition](https://gptkino.com/de/watch/hvs4q-audition-1999/) (1999) · Takashi Miike
+58. [Shoplifters – Familienbande](https://gptkino.com/de/watch/mmsjs-shoplifters-2019/) (2018) · Hirokazu Koreeda
+59. [Attack on Titan: The Final Season, The Final Chapters - Part 2](https://gptkino.com/de/watch/gctbv-attack-on-titan-the-final-season-the-final-chapters-part-2-2023/) (2023) · Yuichiro Hayashi
+60. [The Bling Ring](https://gptkino.com/de/watch/4zhkq-the-bling-ring-2013/) (2013) · Sofia Coppola
+61. [Enter the Void](https://gptkino.com/de/watch/v8fps-enter-the-void-2010/) (2009) · Gaspar Noé
+62. [Demon Slayer: Kimetsu no Yaiba Infinity Castle](https://gptkino.com/de/watch/pfzj7-demon-slayer-kimetsu-no-yaiba-infinity-castle-2025/) (2025) · Haruo Sotozaki
+63. [Animatrix](https://gptkino.com/de/watch/zf24p-the-animatrix-2003/) (2003) · Takeshi Koike, Yoshiaki Kawajiri
+64. [Burning](https://gptkino.com/de/watch/455t8-burning-2019/) (2018) · Lee Chang-dong
+65. [Ring – Das Original](https://gptkino.com/de/watch/46qdg-ring-1998/) (1998) · Hideo Nakata
+66. [Sonic the Hedgehog 3](https://gptkino.com/de/watch/8492s-sonic-the-hedgehog-3-2024/) (2024) · Jeff Fowler
+67. [Final Fantasy: Die Mächte in dir](https://gptkino.com/de/watch/89cvm-final-fantasy-the-spirits-within-2001/) (2001) · Hironobu Sakaguchi
+68. [Ein einfacher Plan](https://gptkino.com/de/watch/zn876-a-simple-plan-1999/) (1998) · Sam Raimi
+69. [Stimme des Herzens – Whisper of the heart](https://gptkino.com/de/watch/95vk7-whisper-of-the-heart-1996/) (1995) · Yoshifumi Kondō
+70. [Speed Racer](https://gptkino.com/de/watch/nxr5f-speed-racer-2008/) (2008) · Lilly Wachowski, Lana Wachowski
+71. [Ouija: Ursprung des Bösen](https://gptkino.com/de/watch/wssft-ouija-origin-of-evil-2016/) (2016) · Mike Flanagan
+72. [Neon Genesis Evangelion: The End of Evangelion](https://gptkino.com/de/watch/hphjt-the-end-of-evangelion-2002/) (1997) · Kazuya Tsurumaki, Hideaki Anno
+73. [Drive My Car](https://gptkino.com/de/watch/25z7m-drive-my-car-2022/) (2021) · Ryusuke Hamaguchi
+74. [Die Stadt der Blinden](https://gptkino.com/de/watch/z547h-blindness-2009/) (2008) · Fernando Meirelles
+75. [Das Mädchen, das durch die Zeit sprang](https://gptkino.com/de/watch/kqbd2-the-girl-who-leapt-through-time-2012/) (2006) · Mamoru Hosoda
+76. [Chainsaw Man – The Movie: Reze Arc](https://gptkino.com/de/watch/f2q99-chainsaw-man-the-movie-reze-arc-2025/) (2025) · Tatsuya Yoshihara
+77. [Das Königreich der Katzen](https://gptkino.com/de/watch/brz96-the-cat-returns-2005/) (2002) · Hiroyuki Morita
+78. [Weathering with You – Das Mädchen, das die Sonne berührte](https://gptkino.com/de/watch/2gtxx-weathering-with-you-2020/) (2019) · Makoto Shinkai
+79. [Silent Hill: Revelation](https://gptkino.com/de/watch/jpm6s-silent-hill-revelation-2012/) (2012) · M. J. Bassett
+80. [5 Centimeters per Second](https://gptkino.com/de/watch/4t58z-5-centimeters-per-second-2007/) (2007) · Makoto Shinkai
+81. [13 Assassins](https://gptkino.com/de/watch/4gbp7-13-assassins-2010/) (2010) · Takashi Miike
+82. [Control](https://gptkino.com/de/watch/qxhmj-control-2008/) (2007) · Anton Corbijn
+83. [Night on Earth](https://gptkino.com/de/watch/m6mwh-night-on-earth-1991/) (1991) · Jim Jarmusch
+84. [Coffee and Cigarettes](https://gptkino.com/de/watch/hsnzh-coffee-and-cigarettes-2003/) (2003) · Jim Jarmusch
+85. [Timecop](https://gptkino.com/de/watch/s2hf9-timecop-1994/) (1994) · Peter Hyams
+86. [Rental Family](https://gptkino.com/de/watch/ptnn7-rental-family-2026/) (2025) · Hikari
+87. [Die WonderBoys](https://gptkino.com/de/watch/mv9z4-wonder-boys-2000/) (2000) · Curtis Hanson
+88. [Jujutsu Kaisen 0](https://gptkino.com/de/watch/j536m-jujutsu-kaisen-0-2022/) (2021) · Sunghoo Park
+89. [Suzume](https://gptkino.com/de/watch/7grqv-suzume-2023/) (2022) · Makoto Shinkai
+90. [Chaplin](https://gptkino.com/de/watch/kjxw7-chaplin-1992/) (1992) · Richard Attenborough
+91. [Black Rain](https://gptkino.com/de/watch/f567g-black-rain-1989/) (1989) · Ridley Scott
+92. [Ichi the Killer](https://gptkino.com/de/watch/d3mmk-ichi-the-killer-2001/) (2001) · Takashi Miike
+93. [Mary Shelley’s Frankenstein](https://gptkino.com/de/watch/6vp77-mary-shelleys-frankenstein-1995/) (1994) · Kenneth Branagh
+94. [The Crying Game](https://gptkino.com/de/watch/dg728-the-crying-game-1992/) (1992) · Neil Jordan
+95. [Die Legende der Prinzessin Kaguya](https://gptkino.com/de/watch/6rvmx-the-tale-of-the-princess-kaguya-2015/) (2013) · Isao Takahata
+96. [The Garden of Words](https://gptkino.com/de/watch/ptbt3-the-garden-of-words-2013/) (2013) · Makoto Shinkai
+97. [Bin-jip – Leere Häuser](https://gptkino.com/de/watch/dg4p9-3-iron-2005/) (2004) · Kim Ki-duk
+98. [Naked Lunch](https://gptkino.com/de/watch/gdwf9-naked-lunch-1992/) (1991) · David Cronenberg
+99. [Der Mohnblumenberg](https://gptkino.com/de/watch/sf7jw-from-up-on-poppy-hill-2021/) (2011) · Gorō Miyazaki
+100. [Final Fantasy VII: Advent Children](https://gptkino.com/de/watch/ftggc-final-fantasy-vii-advent-children-2005/) (2005) · Tetsuya Nomura

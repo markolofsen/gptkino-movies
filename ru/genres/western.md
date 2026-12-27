@@ -1,6 +1,6 @@
-# Вестерны
+# Вестерн
 
-[Все подборки](../../README.md) · [gptkino.com](https://gptkino.com/ru/)
+[Оглавление](../README.md) · [gptkino.com](https://gptkino.com/ru/)
 
 1. [Джанго освобождённый](https://gptkino.com/ru/watch/zztvk-django-unchained-2013/) (2012) · Quentin Tarantino
 2. [Старикам тут не место](https://gptkino.com/ru/watch/8cz4d-no-country-for-old-men-2008/) (2007) · Ethan Coen, Joel Coen
@@ -52,3 +52,53 @@
 48. [Аппалуза](https://gptkino.com/ru/watch/jmh6s-appaloosa-2008/) (2008) · Ed Harris
 49. [Эддингтон](https://gptkino.com/ru/watch/9ngm9-eddington-2025/) (2025) · Ari Aster
 50. [Городские пижоны](https://gptkino.com/ru/watch/qqz36-city-slickers-1991/) (1991) · Ron Underwood
+51. [Джона Хекс](https://gptkino.com/ru/watch/9h9bc-jonah-hex-2010/) (2010) · Jimmy Hayward
+52. [Призраки Марса](https://gptkino.com/ru/watch/3ghpc-ghosts-of-mars-2001/) (2001) · John Carpenter
+53. [Уайетт Эрп](https://gptkino.com/ru/watch/g78kf-wyatt-earp-1994/) (1994) · Lawrence Kasdan
+54. [Предложение](https://gptkino.com/ru/watch/zt7d7-the-proposition-2005/) (2005) · John Hillcoat
+55. [Сильверадо](https://gptkino.com/ru/watch/8pz9r-silverado-1986/) (1985) · Lawrence Kasdan
+56. [Почти полная тьма](https://gptkino.com/ru/watch/gbhsm-near-dark-1988/) (1987) · Kathryn Bigelow
+57. [Строго на запад](https://gptkino.com/ru/watch/fnq2f-slow-west-2015/) (2015) · John Maclean
+58. [Старый Генри](https://gptkino.com/ru/watch/h3t3q-old-henry-2021/) (2021) · Potsy Ponciroli
+59. [Преисподняя](https://gptkino.com/ru/watch/23t7k-brimstone-2017/) (2016) · Martin Koolhoven
+60. [Спасение](https://gptkino.com/ru/watch/qbb3q-the-salvation-2014/) (2014) · Kristian Levring
+61. [Горизонты: Часть первая](https://gptkino.com/ru/watch/ft6r9-horizon-an-american-saga-chapter-1-2024/) (2024) · Kevin Costner
+62. [Три могилы](https://gptkino.com/ru/watch/h853r-the-three-burials-of-melquiades-estrada-2007/) (2005) · Tommy Lee Jones
+63. [Яхши Баты](https://gptkino.com/ru/watch/fgzjp-yahsi-bati-the-ottoman-cowboys-2010/) (2009) · Ömer Faruk Sorak
+64. [Последний рейд](https://gptkino.com/ru/watch/dgcqs-the-missing-2004/) (2003) · Ron Howard
+65. [Молодые стрелки 2](https://gptkino.com/ru/watch/wrcr7-young-guns-ii-1990/) (1990) · Geoff Murphy
+66. [Бандитки](https://gptkino.com/ru/watch/4b498-bandidas-2006/) (2006) · Espen Sandberg, Joachim Rønning
+67. [Местный](https://gptkino.com/ru/watch/sn6h9-the-homesman-2016/) (2014) · Tommy Lee Jones
+68. [Водопад Ангела](https://gptkino.com/ru/watch/c28q5-seraphim-falls-2006/) (2006) · David Von Ancken
+69. [Звезда шерифа](https://gptkino.com/ru/watch/z5n99-lone-star-1997/) (1996) · John Sayles
+70. [Американская сказка 2: Фейвел едет на Запад](https://gptkino.com/ru/watch/rrw5f-an-american-tail-fievel-goes-west-1992/) (1991) · Phil Nibbelink, Simon Wells
+71. [Не бей копытом](https://gptkino.com/ru/watch/kvtgs-home-on-the-range-2004/) (2004) · John Sanford, Will Finn
+72. [Дэдвуд](https://gptkino.com/ru/watch/dbmbv-deadwood-the-movie-2019/) (2019) · Daniel Minahan
+73. [Банда Келли](https://gptkino.com/ru/watch/njdxt-ned-kelly-2003/) (2003) · Gregor Jordan
+74. [Куигли в Австралии](https://gptkino.com/ru/watch/627ck-quigley-down-under-1991/) (1990) · Simon Wincer
+75. [Аламо](https://gptkino.com/ru/watch/gnw8c-the-alamo-2004/) (2004) · John Lee Hancock
+76. [Мокасины Маниту](https://gptkino.com/ru/watch/rwgx5-der-schuh-des-manitu-2001/) (2001) · Michael Herbig
+77. [В долине насилия](https://gptkino.com/ru/watch/k8thk-in-a-valley-of-violence-2016/) (2016) · Ti West
+78. [Громовое сердце](https://gptkino.com/ru/watch/wgp5t-thunderheart-1992/) (1992) · Michael Apted
+79. [Врата рая](https://gptkino.com/ru/watch/jzwjx-heavens-gate-1985/) (1980) · Michael Cimino
+80. [Обход Мика](https://gptkino.com/ru/watch/583zq-meeks-cutoff-2011/) (2010) · Kelly Reichardt
+81. [Сукияки Вестерн Джанго](https://gptkino.com/ru/watch/hrmqg-sukiyaki-western-django-2009/) (2007) · Takashi Miike
+82. [Джеронимо: Американская легенда](https://gptkino.com/ru/watch/qz75d-geronimo-an-american-legend-1994/) (1993) · Walter Hill
+83. [Тёмная долина](https://gptkino.com/ru/watch/xc6tc-the-dark-valley-2014/) (2014) · Andreas Prochaska
+84. [Погоня с Дьяволом](https://gptkino.com/ru/watch/8f42n-ride-with-the-devil-2001/) (1999) · Ang Lee
+85. [Заброшенный](https://gptkino.com/ru/watch/tt2t9-forsaken-2014/) (2014) · Jon Cassar
+86. [Скачущие издалека](https://gptkino.com/ru/watch/z2536-the-long-riders-1980/) (1980) · Walter Hill
+87. [Как взорвать трубопровод](https://gptkino.com/ru/watch/f4kr3-how-to-blow-up-a-pipeline-2023/) (2022) · Daniel Goldhaber
+88. [Старый путь](https://gptkino.com/ru/watch/bn6x6-the-old-way-2023/) (2023) · Brett Donowho
+89. [Блэкторн](https://gptkino.com/ru/watch/zrvh5-blackthorn-2011/) (2011) · Mateo Gil
+90. [Мертвецам не больно](https://gptkino.com/ru/watch/gmm9c-the-dead-dont-hurt-2024/) (2023) · Viggo Mortensen
+91. [Мужчина с заснеженной реки](https://gptkino.com/ru/watch/qmnwb-the-man-from-snowy-river-1984/) (1982) · George T. Miller
+92. [Сладостный край](https://gptkino.com/ru/watch/fjk5s-sweet-country-2018/) (2017) · Warwick Thornton
+93. [Все меры предосторожности](https://gptkino.com/ru/watch/zh54t-extreme-prejudice-1988/) (1987) · Walter Hill
+94. [Ред-Хилл](https://gptkino.com/ru/watch/tckbt-red-hill-2010/) (2010) · Patrick Hughes
+95. [Фронтера](https://gptkino.com/ru/watch/92v3f-frontera-2014/) (2014) · Michael Berry
+96. [The Ballad of Lefty Brown](https://gptkino.com/ru/watch/rr2dd-the-ballad-of-lefty-brown-2017/) (2017) · Jared Moshe
+97. [Висельники](https://gptkino.com/ru/watch/pzqds-gallowwalkers-2012/) (2012) · Andrew Goth
+98. [Браво!](https://gptkino.com/ru/watch/7dxcv-aferim-2015/) (2015) · Radu Jude
+99. [Умереть за доллар](https://gptkino.com/ru/watch/bn77d-dead-for-a-dollar-2022/) (2022) · Walter Hill
+100. [Перекрёсток мясника](https://gptkino.com/ru/watch/9nmv6-butchers-crossing-2022/) (2022) · Gabe Polsky
